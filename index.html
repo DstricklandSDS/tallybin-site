@@ -4,22 +4,99 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>TallyBin — offline inventory for iPhone and iPad</title>
-<meta name="description" content="TallyBin: offline-first inventory for iPhone and iPad. Your data stays on your device.">
+<meta name="description" content="TallyBin: offline-first inventory for iPhone and iPad. Scan barcodes, count stock and get low-stock alerts. Your data stays on your device: no account, nothing sent anywhere.">
+<meta name="theme-color" content="#1F6F5C">
 <link rel="stylesheet" href="style.css">
 </head>
-<body>
+<body class="home">
+<a class="skip" href="#main">Skip to content</a>
 <header>
-  <a class="brand" href="index.html">TallyBin</a>
-  <nav><a href="privacy.html">Privacy</a><a href="terms.html">Terms</a><a href="support.html">Support</a></nav>
+  <a class="brand" href="index.html"><svg class="mark" viewBox="0 0 64 64" width="28" height="28" aria-hidden="true" focusable="false"><rect width="64" height="64" rx="14" fill="#1F6F5C"/><g stroke="#fff" stroke-width="5" stroke-linecap="round"><path d="M18 16v32M27 16v32M36 16v32M45 16v32M12 42 51 22"/></g></svg>TallyBin</a>
+  <nav aria-label="Site"><a href="#features">Features</a><a href="#pricing">Pricing</a><a href="support.html">Support</a></nav>
 </header>
-<main>
-<h1>TallyBin</h1>
-<p>Offline-first inventory for iPhone and iPad. Track items, stock movements, counts and suppliers, with photos and barcode scanning. Everything stays on your device: no account, no server, no tracking.</p>
-<ul>
-  <li><a href="privacy.html">Privacy Policy</a></li>
-  <li><a href="terms.html">Terms of Use</a> (including TallyBin Pro subscription terms)</li>
-  <li><a href="support.html">Support</a></li>
-</ul>
+<main id="main">
+
+<section class="hero" aria-labelledby="hero-title">
+  <svg class="hero-mark" viewBox="0 0 64 64" width="96" height="96" role="img" aria-label="TallyBin app icon: four tally strokes crossed by a slash"><rect width="64" height="64" rx="14" fill="#1F6F5C"/><g stroke="#fff" stroke-width="5" stroke-linecap="round"><path d="M18 16v32M27 16v32M36 16v32M45 16v32M12 42 51 22"/></g></svg>
+  <h1 id="hero-title">Know what’s on the shelf. Keep it on your device.</h1>
+  <p class="lede">TallyBin is offline-first inventory for iPhone and iPad. Scan, count and track stock without an account, a server or a signal.</p>
+  <div class="store" id="get">
+    <span class="store-badge"><span class="store-small">Coming soon to the</span> App Store</span>
+    <p class="store-note">TallyBin isn’t on the App Store yet. Check back here for the launch.</p>
+  </div>
+</section>
+
+<section aria-labelledby="who-title">
+  <h2 id="who-title">Made for people who count real things</h2>
+  <ul class="who">
+    <li><strong>Small shops</strong> keeping the back room in step with the shop floor.</li>
+    <li><strong>Trades vans</strong> where parts live in bins and there’s no signal on site.</li>
+    <li><strong>Stockrooms</strong> shared by a few people on one iPad.</li>
+    <li><strong>Makers</strong> tracking materials, parts and finished pieces.</li>
+  </ul>
+</section>
+
+<section id="features" aria-labelledby="features-title">
+  <h2 id="features-title">What it does</h2>
+  <div class="features">
+    <article class="feature">
+      <h3>Barcode scanning</h3>
+      <p>Point the camera at a barcode to find or add an item. Scanning happens on the device with Apple’s built-in frameworks.</p>
+    </article>
+    <article class="feature">
+      <h3>Low-stock alerts</h3>
+      <p>Set a threshold per item and get a low-stock digest as a notification, scheduled on the device at the time you choose.</p>
+    </article>
+    <article class="feature">
+      <h3>Stock counts with variances</h3>
+      <p>Walk the shelves, enter what you find, and see where the count differs from what TallyBin expected.</p>
+    </article>
+    <article class="feature">
+      <h3>Suppliers</h3>
+      <p>Keep supplier contacts, phone numbers, emails and notes next to the items you buy from them.</p>
+    </article>
+    <article class="feature">
+      <h3>Users, PINs and who did what</h3>
+      <p>Add local users with PINs on a shared device. Every stock movement records who made it, when and why.</p>
+    </article>
+    <article class="feature">
+      <h3>Reports, CSV and backups</h3>
+      <p>Run reports, export to CSV, import from CSV, and make a full backup — photos and history included — to keep wherever you like.</p>
+    </article>
+  </div>
+  <p class="aside">Items can also carry photos, locations, expiry dates and notes. TallyBin runs on iPhone and iPad.</p>
+</section>
+
+<section class="privacy" aria-labelledby="privacy-title">
+  <h2 id="privacy-title">Your inventory never leaves your device</h2>
+  <ul class="checks">
+    <li><strong>No account.</strong> Open the app and start. Nothing to sign up for.</li>
+    <li><strong>Nothing sent anywhere.</strong> There is no TallyBin server, no analytics, no ads and no tracking.</li>
+    <li><strong>Works offline.</strong> No internet connection needed, ever.</li>
+    <li><strong>You decide what leaves.</strong> Backups and exports go only where you share them.</li>
+  </ul>
+  <p>Because we never have a copy, we can’t lose it, sell it or look at it — and we can’t recover it either, so TallyBin reminds you to back up. Read the <a href="privacy.html">Privacy Policy</a>.</p>
+</section>
+
+<section id="pricing" aria-labelledby="pricing-title">
+  <h2 id="pricing-title">Pricing</h2>
+  <div class="plans">
+    <div class="plan">
+      <h3>Free</h3>
+      <p class="price">$0</p>
+      <p>Every feature, for up to 25 active items. Archived items don’t count.</p>
+    </div>
+    <div class="plan plan-pro">
+      <h3>TallyBin Pro</h3>
+      <p class="price">$7.99<span>/month</span></p>
+      <p class="price-alt">or $59.99/year</p>
+      <p>No item limit. Both plans start with a 2-week free trial and renew automatically until you cancel.</p>
+    </div>
+  </div>
+  <p class="always-free"><strong>Always free, with or without Pro:</strong> viewing and searching your data, reports, CSV export, backups and restore. Your data is never locked away.</p>
+  <p class="meta">Prices in US dollars; the App Store shows the price for your country before you buy. Subscriptions are billed and managed by Apple. See the <a href="terms.html">Terms of Use</a>.</p>
+</section>
+
 </main>
 <footer>
   <p>© 2026 [[Strickland Digital Studios LLC — confirm legal name]] · <a href="privacy.html">Privacy</a> · <a href="terms.html">Terms</a> · <a href="support.html">Support</a></p>
