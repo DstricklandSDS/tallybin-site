@@ -1,19 +1,55 @@
 <!doctype html>
 <html lang="en">
 <head>
-<meta charset="utf-8">
-<meta name="viewport" content="width=device-width, initial-scale=1">
 <title>Privacy Policy — TallyBin</title>
 <meta name="description" content="TallyBin's privacy policy: the app collects no data. Everything stays on your device.">
+<!-- head:start (tools/build.py) -->
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="color-scheme" content="light dark">
+<meta name="theme-color" content="#14453A">
+<link rel="icon" href="assets/brand/favicon.svg" type="image/svg+xml">
+<link rel="icon" href="assets/brand/favicon-32.png" sizes="32x32" type="image/png">
+<link rel="apple-touch-icon" href="assets/brand/apple-touch-icon.png">
+<link rel="preload" href="assets/fonts/inter-var-latin.woff2" as="font" type="font/woff2" crossorigin>
 <link rel="stylesheet" href="style.css">
+<meta property="og:type" content="website">
+<meta property="og:site_name" content="TallyBin">
+<meta property="og:title" content="Privacy Policy — TallyBin">
+<meta property="og:description" content="TallyBin's privacy policy: the app collects no data. Everything stays on your device.">
+<meta property="og:url" content="https://dstricklandsds.github.io/tallybin-site/privacy.html">
+<meta property="og:image" content="https://dstricklandsds.github.io/tallybin-site/assets/brand/og-image.jpg">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta property="og:image:alt" content="TallyBin: Know what’s on the shelf. Keep it on your device. Coming soon to the App Store.">
+<meta name="twitter:card" content="summary_large_image">
+<script>document.documentElement.classList.add("js")</script>
+<script src="site.js" defer></script>
+<!-- head:end -->
 </head>
 <body>
-<header>
-  <a class="brand" href="index.html">TallyBin</a>
-  <nav><a href="privacy.html" aria-current="page">Privacy</a><a href="terms.html">Terms</a><a href="support.html">Support</a></nav>
+<!-- header:start (tools/build.py) -->
+<a class="skip" href="#main">Skip to content</a>
+<header class="site-header">
+  <div class="wrap">
+    <a class="brand" href="index.html" aria-label="TallyBin home"><svg viewBox="0 0 64 64" aria-hidden="true" focusable="false"><rect width="64" height="64" rx="14" fill="#1F6F5C"/><path d="M17.28 19.13V44.75M26.25 19.13V44.75M35.19 19.13V44.75M44.13 19.13V44.75M12.81 43.56 48.63 20.44" fill="none" stroke="#fff" stroke-width="4.8" stroke-linecap="round"/></svg><span class="brand-text">TallyBin</span></a>
+    <nav class="site-nav" aria-label="Main">
+      <a href="features.html">Features</a>
+      <a href="pricing.html">Pricing</a>
+      <a href="privacy.html" aria-current="page">Privacy</a>
+      <a href="support.html">Support</a>
+    </nav>
+  </div>
 </header>
-<main>
-<h1>Privacy Policy</h1>
+<!-- header:end -->
+<main id="main">
+<section class="page-hero" aria-labelledby="page-title">
+  <div class="wrap">
+    <p class="eyebrow">Legal</p>
+    <h1 id="page-title">Privacy Policy</h1>
+  </div>
+</section>
+<article class="doc">
 <p class="meta">Effective [[EFFECTIVE DATE]] · Published by [[Strickland Digital Studios LLC — confirm legal name]] (“we”, “us”)</p>
 
 <div class="summary">
@@ -35,7 +71,7 @@
   <li>Local users you create on the device: their names, whether they are an admin, and their PINs. PINs are never stored as typed; they are stored salted and hashed.</li>
   <li>Details you enter in Settings, such as your company name, your name, your email address and a profile photo. These are used only for display inside the app and in files you export; they are not sent to us.</li>
   <li>App preferences, such as theme, alert times and backup reminders.</li>
-  <li>The expiry date of your TallyBin Pro subscription, if you have one, as last reported by Apple (see section 5).</li>
+  <li>Which TallyBin subscription you have (Plus or Pro), if any, and its expiry date, as last reported by Apple (see section 5).</li>
 </ul>
 <p>None of this is sent to us or to anyone else by the app. TallyBin contains no code that connects to a server of ours, and it works with no internet connection at all.</p>
 
@@ -68,7 +104,7 @@
 <p>Separately from TallyBin, Apple may share crash reports and usage statistics with app developers if you have turned on “Share with App Developers” in your device’s Analytics settings. That sharing is controlled by you and by Apple, is described in Apple’s privacy policy, and does not identify you to us.</p>
 
 <h2>5. Subscriptions and purchases</h2>
-<p>TallyBin Pro subscriptions are bought, billed and managed by Apple through the App Store. Apple processes the payment; we never receive your name, Apple ID, email address or payment details.</p>
+<p>TallyBin Plus and Pro subscriptions are bought, billed and managed by Apple through the App Store. Apple processes the payment; we never receive your name, Apple ID, email address or payment details.</p>
 <p>To know whether you are subscribed, the app asks Apple’s StoreKit on your device and remembers the answer (the product and its expiry date) in a small file on the device. That file is not included in backups. Apple gives us sales reports that are not linked to your identity.</p>
 <p>Apple’s handling of your purchase is covered by <a href="https://www.apple.com/legal/privacy/">Apple’s Privacy Policy</a>.</p>
 
@@ -92,9 +128,39 @@
 <h2>10. Contact</h2>
 <p>[[Strickland Digital Studios LLC — confirm legal name]]<br>
 Email: [[CONTACT EMAIL]]</p>
+</article>
 </main>
-<footer>
-  <p>© 2026 [[Strickland Digital Studios LLC — confirm legal name]] · <a href="privacy.html">Privacy</a> · <a href="terms.html">Terms</a> · <a href="support.html">Support</a></p>
+<!-- footer:start (tools/build.py) -->
+<footer class="site-footer">
+  <div class="wrap">
+    <div class="footer-brand">
+      <a class="brand" href="index.html"><svg viewBox="0 0 64 64" aria-hidden="true" focusable="false"><rect width="64" height="64" rx="14" fill="#1F6F5C"/><path d="M17.28 19.13V44.75M26.25 19.13V44.75M35.19 19.13V44.75M44.13 19.13V44.75M12.81 43.56 48.63 20.44" fill="none" stroke="#fff" stroke-width="4.8" stroke-linecap="round"/></svg>TallyBin</a>
+      <p>Offline-first inventory for iPhone and iPad. No account, no server, nothing sent anywhere. Coming soon to the App Store.</p>
+    </div>
+    <div class="footer-cols">
+      <div>
+        <h2>TallyBin</h2>
+        <ul>
+          <li><a href="index.html">Home</a></li>
+          <li><a href="features.html">Features</a></li>
+          <li><a href="pricing.html">Pricing</a></li>
+        </ul>
+      </div>
+      <div>
+        <h2>Help and legal</h2>
+        <ul>
+          <li><a href="support.html">Support</a></li>
+          <li><a href="privacy.html">Privacy Policy</a></li>
+          <li><a href="terms.html">Terms of Use</a></li>
+        </ul>
+      </div>
+    </div>
+    <div class="footer-legal">
+      <p>A Strickland Digital Studios app.</p>
+      <p>© 2026 [[Strickland Digital Studios LLC — confirm legal name]]. Apple, iPhone and iPad are trademarks of Apple Inc. This site sets no cookies and loads nothing from anyone else.</p>
+    </div>
+  </div>
 </footer>
+<!-- footer:end -->
 </body>
 </html>
