@@ -1,105 +1,313 @@
 <!doctype html>
 <html lang="en">
 <head>
+<title>TallyBin — offline inventory for iPhone and iPad</title>
+<meta name="description" content="TallyBin is offline-first inventory for iPhone and iPad. Scan barcodes, count stock and get low-stock alerts. No account, no server: your data stays on your device.">
+<!-- head:start (tools/build.py) -->
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<title>TallyBin — offline inventory for iPhone and iPad</title>
-<meta name="description" content="TallyBin: offline-first inventory for iPhone and iPad. Scan barcodes, count stock and get low-stock alerts. Your data stays on your device: no account, nothing sent anywhere.">
-<meta name="theme-color" content="#1F6F5C">
+<meta name="color-scheme" content="light dark">
+<meta name="theme-color" content="#14453A">
+<link rel="icon" href="assets/brand/favicon.svg" type="image/svg+xml">
+<link rel="icon" href="assets/brand/favicon-32.png" sizes="32x32" type="image/png">
+<link rel="apple-touch-icon" href="assets/brand/apple-touch-icon.png">
+<link rel="preload" href="assets/fonts/inter-var-latin.woff2" as="font" type="font/woff2" crossorigin>
 <link rel="stylesheet" href="style.css">
+<meta property="og:type" content="website">
+<meta property="og:site_name" content="TallyBin">
+<meta property="og:title" content="TallyBin — offline inventory for iPhone and iPad">
+<meta property="og:description" content="TallyBin is offline-first inventory for iPhone and iPad. Scan barcodes, count stock and get low-stock alerts. No account, no server: your data stays on your device.">
+<meta property="og:url" content="https://dstricklandsds.github.io/tallybin-site/">
+<meta property="og:image" content="https://dstricklandsds.github.io/tallybin-site/assets/brand/og-image.jpg">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta property="og:image:alt" content="TallyBin: Know what’s on the shelf. Keep it on your device. Coming soon to the App Store.">
+<meta name="twitter:card" content="summary_large_image">
+<script>document.documentElement.classList.add("js")</script>
+<script src="site.js" defer></script>
+<!-- head:end -->
 </head>
-<body class="home">
+<body>
+<!-- header:start (tools/build.py) -->
 <a class="skip" href="#main">Skip to content</a>
-<header>
-  <a class="brand" href="index.html"><svg class="mark" viewBox="0 0 64 64" width="28" height="28" aria-hidden="true" focusable="false"><rect width="64" height="64" rx="14" fill="#1F6F5C"/><g stroke="#fff" stroke-width="5" stroke-linecap="round"><path d="M18 16v32M27 16v32M36 16v32M45 16v32M12 42 51 22"/></g></svg>TallyBin</a>
-  <nav aria-label="Site"><a href="#features">Features</a><a href="#pricing">Pricing</a><a href="support.html">Support</a></nav>
+<header class="site-header">
+  <div class="wrap">
+    <a class="brand" href="index.html" aria-label="TallyBin home"><svg viewBox="0 0 64 64" aria-hidden="true" focusable="false"><rect width="64" height="64" rx="14" fill="#1F6F5C"/><path d="M17.28 19.13V44.75M26.25 19.13V44.75M35.19 19.13V44.75M44.13 19.13V44.75M12.81 43.56 48.63 20.44" fill="none" stroke="#fff" stroke-width="4.8" stroke-linecap="round"/></svg><span class="brand-text">TallyBin</span></a>
+    <nav class="site-nav" aria-label="Main">
+      <a href="features.html">Features</a>
+      <a href="pricing.html">Pricing</a>
+      <a href="privacy.html">Privacy</a>
+      <a href="support.html">Support</a>
+    </nav>
+  </div>
 </header>
+<!-- header:end -->
 <main id="main">
 
 <section class="hero" aria-labelledby="hero-title">
-  <svg class="hero-mark" viewBox="0 0 64 64" width="96" height="96" role="img" aria-label="TallyBin app icon: four tally strokes crossed by a slash"><rect width="64" height="64" rx="14" fill="#1F6F5C"/><g stroke="#fff" stroke-width="5" stroke-linecap="round"><path d="M18 16v32M27 16v32M36 16v32M45 16v32M12 42 51 22"/></g></svg>
-  <h1 id="hero-title">Know what’s on the shelf. Keep it on your device.</h1>
-  <p class="lede">TallyBin is offline-first inventory for iPhone and iPad. Scan, count and track stock without an account, a server or a signal.</p>
-  <div class="store" id="get">
-    <span class="store-badge"><span class="store-small">Coming soon to the</span> App Store</span>
-    <p class="store-note">TallyBin isn’t on the App Store yet. Check back here for the launch.</p>
-  </div>
-</section>
-
-<section aria-labelledby="who-title">
-  <h2 id="who-title">Made for people who count real things</h2>
-  <ul class="who">
-    <li><strong>Small shops</strong> keeping the back room in step with the shop floor.</li>
-    <li><strong>Trades vans</strong> where parts live in bins and there’s no signal on site.</li>
-    <li><strong>Stockrooms</strong> shared by a few people on one iPad.</li>
-    <li><strong>Makers</strong> tracking materials, parts and finished pieces.</li>
-  </ul>
-</section>
-
-<section id="features" aria-labelledby="features-title">
-  <h2 id="features-title">What it does</h2>
-  <div class="features">
-    <article class="feature">
-      <h3>Barcode scanning</h3>
-      <p>Point the camera at a barcode to find or add an item. Scanning happens on the device with Apple’s built-in frameworks.</p>
-    </article>
-    <article class="feature">
-      <h3>Low-stock alerts</h3>
-      <p>Set a threshold per item and get a low-stock digest as a notification, scheduled on the device at the time you choose.</p>
-    </article>
-    <article class="feature">
-      <h3>Stock counts with variances</h3>
-      <p>Walk the shelves, enter what you find, and see where the count differs from what TallyBin expected.</p>
-    </article>
-    <article class="feature">
-      <h3>Suppliers</h3>
-      <p>Keep supplier contacts, phone numbers, emails and notes next to the items you buy from them.</p>
-    </article>
-    <article class="feature">
-      <h3>Users, PINs and who did what</h3>
-      <p>Add local users with PINs on a shared device. Every stock movement records who made it, when and why.</p>
-    </article>
-    <article class="feature">
-      <h3>Reports, CSV and backups</h3>
-      <p>Run reports, export to CSV, import from CSV, and make a full backup — photos and history included — to keep wherever you like.</p>
-    </article>
-  </div>
-  <p class="aside">Items can also carry photos, locations, expiry dates and notes. TallyBin runs on iPhone and iPad.</p>
-</section>
-
-<section class="privacy" aria-labelledby="privacy-title">
-  <h2 id="privacy-title">Your inventory never leaves your device</h2>
-  <ul class="checks">
-    <li><strong>No account.</strong> Open the app and start. Nothing to sign up for.</li>
-    <li><strong>Nothing sent anywhere.</strong> There is no TallyBin server, no analytics, no ads and no tracking.</li>
-    <li><strong>Works offline.</strong> No internet connection needed, ever.</li>
-    <li><strong>You decide what leaves.</strong> Backups and exports go only where you share them.</li>
-  </ul>
-  <p>Because we never have a copy, we can’t lose it, sell it or look at it — and we can’t recover it either, so TallyBin reminds you to back up. Read the <a href="privacy.html">Privacy Policy</a>.</p>
-</section>
-
-<section id="pricing" aria-labelledby="pricing-title">
-  <h2 id="pricing-title">Pricing</h2>
-  <div class="plans">
-    <div class="plan">
-      <h3>Free</h3>
-      <p class="price">$0</p>
-      <p>Every feature, for up to 25 active items. Archived items don’t count.</p>
+  <div class="wrap">
+    <div>
+      <p class="eyebrow" style="color:#CDEBE0">Offline inventory for iPhone and iPad</p>
+      <h1 id="hero-title">Know what’s on the shelf. <span>Keep it on your device.</span></h1>
+      <p class="lede">Scan, adjust and count stock, see what’s running low and who moved it. No account, no server, and no signal needed in the back store.</p>
+      <div class="hero-actions" id="get">
+        <p class="soon" style="margin:0"><img src="assets/brand/tallybin-mark-launch.svg" alt="" width="26" height="26" style="border-radius:7px"><span><small>Coming soon to the</small>App Store</span></p>
+        <a class="btn btn-outline-light" href="features.html">See what it does</a>
+      </div>
+      <p class="hero-note">Free for up to 25 items. Plus and Pro start with a 2-week free trial.</p>
     </div>
-    <div class="plan plan-pro">
-      <h3>TallyBin Pro</h3>
-      <p class="price">$7.99<span>/month</span></p>
-      <p class="price-alt">or $59.99/year</p>
-      <p>No item limit. Both plans start with a 2-week free trial and renew automatically until you cancel.</p>
+
+    <figure class="media hero-media" data-label="app preview">
+      <div class="device device-phone">
+        <div class="screen">
+          <div class="m" aria-hidden="true">
+            <div class="m-bar"><div><div class="m-title">Items</div><div class="m-sub">Harbour Lane Trades · 40 items</div></div><img class="m-mark" src="assets/brand/tallybin-mark.svg" alt=""></div>
+            <div class="m-search">Search name, SKU, barcode…</div>
+            <div class="m-pills"><span class="m-pill on">All 40</span><span class="m-pill">Low 7</span><span class="m-pill">Out 2</span></div>
+            <div class="m-list">
+              <div class="m-row"><span class="m-thumb"></span><span class="m-name"><b>Copper pipe 15mm × 3m</b><i>Back store · CP-15-3</i></span><span class="m-qty">18</span></div>
+              <div class="m-row"><span class="m-thumb t3"></span><span class="m-name"><b>PTFE tape 12mm</b><i>Van 1 · PT-12</i></span><span class="m-qty">3<span class="m-chip m-low">LOW</span></span></div>
+              <div class="m-row"><span class="m-thumb t2"></span><span class="m-name"><b>Isolating valve 15mm</b><i>Van 1 · IV-15</i></span><span class="m-qty">0<span class="m-chip m-out">OUT</span></span></div>
+              <div class="m-row"><span class="m-thumb t5"></span><span class="m-name"><b>Double socket white</b><i>Shelf B · SK-2W</i></span><span class="m-qty">24</span></div>
+              <div class="m-row"><span class="m-thumb"></span><span class="m-name"><b>Copper elbow 22mm</b><i>Shelf A · CE-22</i></span><span class="m-qty">46</span></div>
+            </div>
+            <div class="m-btn">Scan a barcode</div>
+          </div>
+          <img class="real real-poster" src="assets/media/hero-loop.webp" alt="TallyBin’s item list for a plumbing and electrical business, with low and out-of-stock items flagged." width="1320" height="2868" loading="lazy">
+          <video class="real" autoplay muted loop playsinline preload="metadata" poster="assets/media/hero-loop.webp" aria-label="TallyBin in use: scanning a barcode, removing stock with a reason and seeing the item flagged as low.">
+            <source src="assets/media/hero-loop.webm" type="video/webm">
+            <source src="assets/media/hero-loop.mp4" type="video/mp4">
+          </video>
+        </div>
+      </div>
+      <figcaption class="visually-hidden">A preview of TallyBin on iPhone.</figcaption>
+    </figure>
+  </div>
+</section>
+
+<section class="section" aria-labelledby="who-title">
+  <div class="wrap">
+    <div class="section-head">
+      <p class="eyebrow">Who it’s for</p>
+      <h2 id="who-title">Made for people who count real things</h2>
+      <p class="lede">Small teams with real shelves, bins and vans, who want a clear tally without signing up to a cloud system.</p>
+    </div>
+    <div class="grid grid-4">
+      <div class="card who-card">
+        <span class="icon"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M3 9l1.5-5h15L21 9M3 9h18M3 9v11h18V9M9 20v-6h6v6"/></svg></span>
+        <h3>Small shops</h3>
+        <p>Keep the back room in step with the shop floor, and reorder before the shelf is empty.</p>
+      </div>
+      <div class="card who-card">
+        <span class="icon"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M2 7h12v9H2zM14 10h4l3 3v3h-7"/><circle cx="6" cy="17.5" r="1.8"/><circle cx="17" cy="17.5" r="1.8"/></svg></span>
+        <h3>Trades vans</h3>
+        <p>Parts live in bins and vans, often where there’s no signal. TallyBin doesn’t need one.</p>
+      </div>
+      <div class="card who-card">
+        <span class="icon"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M3 21V8l9-5 9 5v13M7 21v-8h10v8M7 17h10"/></svg></span>
+        <h3>Shared stockrooms</h3>
+        <p>A few people on one iPad, each with a PIN, so every change shows who made it.</p>
+      </div>
+      <div class="card who-card">
+        <span class="icon"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M14.7 6.3a4 4 0 0 0-5.4 5.4L3 18l3 3 6.3-6.3a4 4 0 0 0 5.4-5.4l-2.5 2.5-2.4-.6-.6-2.4z"/></svg></span>
+        <h3>Makers and workshops</h3>
+        <p>Track materials, parts and finished pieces, with photos, locations and expiry dates.</p>
+      </div>
     </div>
   </div>
-  <p class="always-free"><strong>Always free, with or without Pro:</strong> viewing and searching your data, reports, CSV export, backups and restore. Your data is never locked away.</p>
-  <p class="meta">Prices in US dollars; the App Store shows the price for your country before you buy. Subscriptions are billed and managed by Apple. See the <a href="terms.html">Terms of Use</a>.</p>
+</section>
+
+<section class="section section-alt" aria-labelledby="features-title">
+  <div class="wrap">
+    <div class="section-head">
+      <p class="eyebrow">What it does</p>
+      <h2 id="features-title">Fast at the shelf. Clear in the office.</h2>
+    </div>
+
+    <article class="headline-feature">
+      <figure class="media" data-label="scanning animation">
+        <div class="device device-phone">
+          <div class="screen">
+            <div class="m m-scan" aria-hidden="true">
+              <div class="m-viewfinder"><span class="m-corners"></span><span class="m-laser"></span></div>
+              <div class="m-sheet">
+                <div class="m-row" style="padding:0;border:0"><span class="m-thumb t3"></span><span class="m-name"><b>PTFE tape 12mm</b><i>Van 1 · 3 in stock</i></span></div>
+                <div class="m-steps"><span>−1</span><span class="on">−5</span><span>+1</span><span>+5</span></div>
+                <div class="m-btn" style="margin:0">Remove 5 · Used</div>
+              </div>
+            </div>
+            <img class="real real-poster" src="assets/media/scan-loop.webp" alt="The TallyBin scanner reading a barcode and opening the matching item." width="1320" height="2868" loading="lazy">
+            <video class="real" autoplay muted loop playsinline preload="none" poster="assets/media/scan-loop.webp" aria-label="Scanning a barcode in TallyBin and removing five from stock with the reason Used.">
+              <source src="assets/media/scan-loop.webm" type="video/webm">
+              <source src="assets/media/scan-loop.mp4" type="video/mp4">
+            </video>
+          </div>
+        </div>
+        <figcaption class="visually-hidden">Scanning a barcode to adjust stock.</figcaption>
+      </figure>
+      <div>
+        <span class="tier tier-all">Every plan</span>
+        <h3>Scan to find. Scan to adjust.</h3>
+        <p>Point the camera at a barcode and TallyBin jumps straight to the item, ready to add or remove stock in a couple of taps, with a reason. Scan something new and it offers to create the item with the barcode filled in.</p>
+        <p class="muted">Barcodes are read on the device with Apple’s built-in frameworks.</p>
+        <a class="more-link" href="features.html#scanning">More about scanning</a>
+      </div>
+    </article>
+
+    <article class="headline-feature">
+      <figure class="media" data-label="low-stock alert">
+        <div class="device device-phone">
+          <div class="screen">
+            <div class="m m-lock" aria-hidden="true">
+              <div class="m-time">7:30</div>
+              <div class="m-date">Tuesday 9 March</div>
+              <div class="m-notif"><img class="m-mark" src="assets/brand/tallybin-mark.svg" alt=""><b>7 items are low on stock</b><span>PTFE tape 12mm, Isolating valve 15mm, Lever connector 3-way (50) and 4 more</span><small>TallyBin · now</small></div>
+            </div>
+            <img class="real" src="assets/media/alert-lockscreen.webp" alt="A TallyBin low-stock notification on the iPhone lock screen listing items that need reordering." width="1320" height="2868" loading="lazy">
+          </div>
+        </div>
+        <figcaption class="visually-hidden">A daily low-stock digest on the lock screen.</figcaption>
+      </figure>
+      <div>
+        <span class="tier tier-all">Every plan</span>
+        <h3>Hear about low stock before the shelf is empty.</h3>
+        <p>Give each item a threshold. Once a day, at the time you choose, one notification sums up everything at or below it. Tap it and the list opens already filtered to what needs ordering.</p>
+        <a class="more-link" href="features.html#alerts">More about alerts</a>
+      </div>
+    </article>
+
+    <article class="headline-feature">
+      <figure class="media" data-label="stock count">
+        <div class="device device-phone">
+          <div class="screen">
+            <div class="m" aria-hidden="true">
+              <div class="m-bar"><div><div class="m-title">Count</div><div class="m-sub">Month-end count · Van 1 · Blind</div></div></div>
+              <div class="m-list">
+                <div class="m-row"><span class="m-name"><b>Compression coupler 15mm</b><i>Expected 20 · Counted 18</i></span><span class="m-qty m-minus">−2</span></div>
+                <div class="m-row"><span class="m-name"><b>Isolating valve 15mm</b><i>Expected 6 · Counted 6</i></span><span class="m-qty">0</span></div>
+                <div class="m-row"><span class="m-name"><b>PTFE tape 12mm</b><i>Expected 3 · Counted 5</i></span><span class="m-qty m-plus">+2</span></div>
+                <div class="m-row"><span class="m-name"><b>Junction box 30A</b><i>Expected 12 · Counted 9</i></span><span class="m-qty m-minus">−3</span></div>
+                <div class="m-row"><span class="m-name"><b>Lever connector 3-way (50)</b><i>Expected 4 · Counted 4</i></span><span class="m-qty">0</span></div>
+              </div>
+              <div class="m-card"><b>3 variances</b> <span class="m-sub">across 12 items counted</span></div>
+              <div class="m-btn">Apply count</div>
+            </div>
+            <img class="real" src="assets/media/count-variances.webp" alt="A finished stock count in TallyBin showing expected and counted quantities and the variance for each item." width="1320" height="2868" loading="lazy">
+          </div>
+        </div>
+        <figcaption class="visually-hidden">A stock count with variances.</figcaption>
+      </figure>
+      <div>
+        <span class="tier tier-all">Every plan</span>
+        <h3>Counts that catch mistakes, not confirm them.</h3>
+        <p>Run a spot check, a month-end count or a year-end stocktake for everything, low stock only, or one location such as a single van. Blind counting hides the expected figure until you enter yours. Apply the count and every difference lands in the item’s history.</p>
+        <a class="more-link" href="features.html#counts">More about counts</a>
+      </div>
+    </article>
+
+    <ul class="also-list" aria-label="More features">
+      <li><a href="features.html#adjustments">Adjustments with reasons</a></li>
+      <li><a href="features.html#suppliers">Suppliers</a></li>
+      <li><a href="features.html#team">Team PINs and who did what</a></li>
+      <li><a href="features.html#reports">Six reports and CSV</a></li>
+      <li><a href="features.html#backups">Backups and new devices</a></li>
+      <li>Photos, locations and expiry dates</li>
+      <li>Light and dark</li>
+    </ul>
+  </div>
+</section>
+
+<section class="section privacy-band" aria-labelledby="privacy-title">
+  <div class="wrap">
+    <div>
+      <p class="eyebrow" style="color:#CDEBE0">The privacy promise</p>
+      <h2 id="privacy-title">Your inventory never leaves your device.</h2>
+      <ul class="ticks">
+        <li><strong>No account.</strong><span>Open the app and start. Nothing to sign up for.</span></li>
+        <li><strong>Nothing sent anywhere.</strong><span>There is no TallyBin server, no analytics, no ads and no tracking.</span></li>
+        <li><strong>Works offline.</strong><span>No internet connection needed, ever.</span></li>
+        <li><strong>You decide what leaves.</strong><span>Backups and exports go only where you share them.</span></li>
+      </ul>
+      <p>Because we never have a copy, we can’t lose it, sell it or look at it. We can’t recover it either, so TallyBin reminds you to back up. <a href="privacy.html">Read the Privacy Policy</a>.</p>
+    </div>
+    <svg class="shield" viewBox="0 0 200 220" role="img" aria-label="A shield containing the TallyBin mark">
+      <path d="M100 8 182 38v62c0 54-36 96-82 112C54 196 18 154 18 100V38z" fill="#1F6F5C" stroke="#6FD3B8" stroke-width="4"/>
+      <g transform="translate(36 46) scale(2)"><path d="M17.28 19.13V44.75M26.25 19.13V44.75M35.19 19.13V44.75M44.13 19.13V44.75M12.81 43.56 48.63 20.44" fill="none" stroke="#fff" stroke-width="4.8" stroke-linecap="round"/></g>
+    </svg>
+  </div>
+</section>
+
+<section class="section" aria-labelledby="pricing-title">
+  <div class="wrap">
+    <div class="section-head center">
+      <p class="eyebrow">Pricing</p>
+      <h2 id="pricing-title">Start free. Grow when you need to.</h2>
+      <p class="lede">Every plan has scanning, alerts, counts, reports, CSV export and backups.</p>
+    </div>
+    <div class="teaser">
+      <div class="card">
+        <h3>Free</h3>
+        <p class="amount">$0</p>
+        <p class="muted">Up to 25 items, one person. Free for good.</p>
+      </div>
+      <div class="card">
+        <h3>Plus</h3>
+        <p class="amount">$7.99<small>/month</small></p>
+        <p class="muted">Unlimited items for one person. Or $59.99 a year.</p>
+      </div>
+      <div class="card" style="border:2px solid var(--green)">
+        <h3>Pro <span class="tier tier-pro">For teams</span></h3>
+        <p class="amount">$10.99<small>/month</small></p>
+        <p class="muted">Team users with PINs, suppliers and CSV import. Or $84.99 a year.</p>
+      </div>
+    </div>
+    <p style="text-align:center;margin-top:2rem"><a class="btn btn-primary" href="pricing.html">Compare plans</a></p>
+    <p class="pricing-notes" style="margin-top:1rem">Prices in US dollars and may vary by country. Plus and Pro include a 2-week free trial through Apple.</p>
+  </div>
+</section>
+
+<section class="section cta-band" aria-labelledby="cta-title" style="padding-top:0">
+  <div class="wrap">
+    <div class="card">
+      <h2 id="cta-title">Coming soon to the App Store</h2>
+      <p>TallyBin is in final testing for iPhone and iPad. Questions before launch? We’re happy to help.</p>
+      <p style="margin:1.5rem 0 0"><a class="btn btn-light" href="support.html">Contact support</a></p>
+    </div>
+  </div>
 </section>
 
 </main>
-<footer>
-  <p>© 2026 [[Strickland Digital Studios LLC — confirm legal name]] · <a href="privacy.html">Privacy</a> · <a href="terms.html">Terms</a> · <a href="support.html">Support</a></p>
+<!-- footer:start (tools/build.py) -->
+<footer class="site-footer">
+  <div class="wrap">
+    <div class="footer-brand">
+      <a class="brand" href="index.html"><svg viewBox="0 0 64 64" aria-hidden="true" focusable="false"><rect width="64" height="64" rx="14" fill="#1F6F5C"/><path d="M17.28 19.13V44.75M26.25 19.13V44.75M35.19 19.13V44.75M44.13 19.13V44.75M12.81 43.56 48.63 20.44" fill="none" stroke="#fff" stroke-width="4.8" stroke-linecap="round"/></svg>TallyBin</a>
+      <p>Offline-first inventory for iPhone and iPad. No account, no server, nothing sent anywhere. Coming soon to the App Store.</p>
+    </div>
+    <div class="footer-cols">
+      <div>
+        <h2>TallyBin</h2>
+        <ul>
+          <li><a href="index.html">Home</a></li>
+          <li><a href="features.html">Features</a></li>
+          <li><a href="pricing.html">Pricing</a></li>
+        </ul>
+      </div>
+      <div>
+        <h2>Help and legal</h2>
+        <ul>
+          <li><a href="support.html">Support</a></li>
+          <li><a href="privacy.html">Privacy Policy</a></li>
+          <li><a href="terms.html">Terms of Use</a></li>
+        </ul>
+      </div>
+    </div>
+    <div class="footer-legal">
+      <p>A Strickland Digital Studios app.</p>
+      <p>© 2026 [[Strickland Digital Studios LLC — confirm legal name]]. Apple, iPhone and iPad are trademarks of Apple Inc. This site sets no cookies and loads nothing from anyone else.</p>
+    </div>
+  </div>
 </footer>
+<!-- footer:end -->
 </body>
 </html>
