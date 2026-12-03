@@ -12,12 +12,15 @@ Run `python3 tools/check_site.py` to see which files are still missing.
 - **Data:** a debug or profile build, Settings → load the demo inventory
   (`lib/data/demo_inventory.dart`): Harbour Lane Trades, 40 items, 3
   suppliers, Sam Rivera (admin, PIN 1111), Priya Shah (2222), Tom Becker
-  (3333), two weeks of movements, one applied monthly count with three
-  variances and an open blind count of Van 1. Seven items are at or below
-  their threshold: five low (Copper elbow 22mm, PVC solvent cement 250ml,
-  Twin & earth 1.5mm 100m, Lever connector 3-way (50), AA batteries (24)) and
-  two out of stock (Push-fit elbow 22mm, MCB 32A Type B). Back up that state
-  once so every reshoot starts the same.
+  (3333), two weeks of movements and one applied monthly count. Then, as
+  Tom, finish the open blind count of Van 1 as a spot check with three
+  variances (Isolating valve 15mm counted 4, Junction box 30A 8, Cable ties
+  200mm (100) 18) and apply it. That gives the state the captured shots use:
+  **eight** items at or below their threshold, six low (Copper elbow 22mm,
+  Isolating valve 15mm, PVC solvent cement 250ml, Twin & earth 1.5mm 100m,
+  Lever connector 3-way (50), AA batteries (24)) and two out of stock
+  (Push-fit elbow 22mm, MCB 32A Type B). Back up that state once so every
+  reshoot starts the same.
 - **Plan:** Pro features show in several shots. Run with
   `--dart-define=TALLYBIN_FORCE_PRO=true` (debug/profile only), or a Pro
   StoreKit test purchase from Xcode. Never show a paywall or price in these.
@@ -41,7 +44,7 @@ The device frame on the site is drawn in CSS, so capture the **bare screen**
 |---|---|---|---|
 | iPhone still | `<name>.webp` | under 200 KB | 660 × 1434 (half the capture) |
 | iPad still | `<name>.webp` | under 200 KB | 1376 × 1032 (half the capture) |
-| Loop | `<name>.mp4` (H.264) **and** `<name>.webm` (VP9), plus poster `<name>.webp` | each video under 2 MB | iPhone 660 wide, iPad 1376 wide, 30 fps, no audio |
+| Loop | `<name>.mp4` (H.264), plus poster `<name>.webp` | each video under 2 MB | iPhone 660 wide, iPad 1376 wide, 30 fps, no audio |
 
 The poster is the loop’s first frame. It is also what people with “reduce
 motion” turned on see instead of the video, so it should make sense alone.
@@ -84,18 +87,17 @@ camera feed, or record this one on a real iPhone with the same data.
 
 ### 3. `alert-lockscreen` — still, iPhone 6.9″, dark (lock screen)
 **Page:** home, low-stock alerts. **File:** `alert-lockscreen.webp`.
-**Screen:** the lock screen with TallyBin’s daily low-stock digest: 7 items,
-naming up to three (e.g. Push-fit elbow 22mm, MCB 32A Type B, Copper elbow
-22mm). Set the alert time a minute ahead in Settings, lock the simulator and
+**Screen:** the lock screen with TallyBin’s daily low-stock digest: “8 items
+are running low”, naming Push-fit elbow 22mm, MCB 32A Type B, Twin & earth
+1.5mm 100m and 5 more. Set the alert time a minute ahead in Settings, lock the simulator and
 wait. Time 9:41 or the alert time.
 
 ### 4. `count-variances` — still, iPhone 6.9″, light
 **Page:** home, counts. **File:** `count-variances.webp`.
-**Screen:** the review step of a count before it is applied, showing
-expected, counted and variance per item, with the three variances visible
-(e.g. finish the open blind count of Van 1 with Compression coupler 15mm
-counted 16, PTFE tape 12mm 42, Junction box 30A 8). The **Apply** button in
-view.
+**Screen:** the Van 1 spot check by Tom (blind count, 7 counted, 3 off,
+−2 net units) with the Variances (3) tab open: Isolating valve 15mm −2,
+Junction box 30A −1, Cable ties 200mm (100) +1. Captured after applying
+(“This count wrote 3 adjustments to item history”).
 
 ### 5. `scan-new-item-loop` — loop, iPhone 6.9″, light
 **Page:** features, Barcode scanning. **Files:** `scan-new-item-loop.mp4`, `.webm`, `.webp`.
@@ -114,11 +116,12 @@ Priya, Tom) and one count entry.
 ### 7. `low-stock-list` — still, iPhone 6.9″, dark
 **Page:** features, Low-stock alerts. **File:** `low-stock-list.webp`.
 **Screen:** the item list as opened from the notification: filtered to low
-stock, all 7 items, with Low/Out badges and thresholds visible.
+stock, all 8 items, with Low/Out badges and thresholds visible.
 
 ### 8. `count-loop` — loop, iPad 13″ landscape, light
 **Page:** features, Stock counts. **Files:** `count-loop.mp4`, `.webm`, `.webp`.
-**Action (8–10 s):** the open blind count of Van 1 → enter counts for two or
+**Action (8–10 s):** start a new blind count of Van 1 (the open one was
+applied for the shots above) → enter counts for two or
 three items with the keypad/steppers (expected hidden) → open the review →
 variances appear in colour → stop before applying.
 **Poster:** the count screen mid-way, an item selected, expected hidden.
