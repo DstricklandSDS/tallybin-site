@@ -141,10 +141,12 @@ the new line shows “Priya”, above earlier lines by Sam and Tom.
 
 ### 11. `reports-ipad` — still, iPad 13″ landscape, light
 **Page:** features, Reports and CSV. **File:** `reports-ipad.webp`.
-**Screen:** Reports with **Low stock and reordering** open, grouped by
-supplier (Northgate, Brightline, Keystone, then the no-supplier items), the
-list of six reports visible in the sidebar if the layout shows one, and the
-export/share control in view.
+**Screen:** the Reports screen: the six report cards (Stock on hand, Low
+stock and reordering, Expiring stock, Dead stock, Movement history, Count
+variances), each with its summary line and Export control. With the
+captured demo state, Low stock and reordering reads “8 items short · 3
+suppliers”. (The app has no separate grouped-by-supplier view on screen;
+the grouping is in the exported CSV.)
 
 ### 12. `backup-share` — still, iPhone 6.9″, dark
 **Page:** features, Backups. **File:** `backup-share.webp`.
