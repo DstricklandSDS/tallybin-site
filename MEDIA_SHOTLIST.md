@@ -119,11 +119,12 @@ Priya, Tom) and one count entry.
 stock, all 8 items, with Low/Out badges and thresholds visible.
 
 ### 8. `count-loop` — loop, iPad 13″ landscape, light
-**Page:** features, Stock counts. **Files:** `count-loop.mp4`, `.webm`, `.webp`.
+**Page:** features, Stock counts. **Files:** `count-loop.mp4`, `.webp` (done).
 **Action (8–10 s):** start a new blind count of Van 1 (the open one was
 applied for the shots above) → enter counts for two or
-three items with the keypad/steppers (expected hidden) → open the review →
-variances appear in colour → stop before applying.
+three items with the keypad/steppers (expected hidden) → each save reveals
+that item’s variance in colour → Finish → stop at “Apply this count?”.
+(The app has no separate review screen; variances show as each item is saved.)
 **Poster:** the count screen mid-way, an item selected, expected hidden.
 
 ### 9. `supplier-detail` — still, iPhone 6.9″, light
@@ -133,7 +134,9 @@ variances appear in colour → stop before applying.
 ones flagged (Push-fit elbow 22mm, Copper elbow 22mm, PVC solvent cement).
 
 ### 10. `team-pin-loop` — loop, iPad 13″ landscape, dark
-**Page:** features, Team users (Pro). **Files:** `team-pin-loop.mp4`, `.webm`, `.webp`.
+**Page:** features, Team users (Pro). **Files:** `team-pin-loop.mp4`, `.webp` (done).
+(Built from full-resolution screenshots with crossfades: the simulator
+recorder dropped the Flutter screen changes on this one.)
 **Action (8–10 s):** sign-in screen with Sam, Priya and Tom → tap Priya →
 enter PIN 2222 → adjust any item (+10, reason **Received**) → open Activity:
 the new line shows “Priya”, above earlier lines by Sam and Tom.
