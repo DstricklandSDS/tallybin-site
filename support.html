@@ -1,19 +1,55 @@
 <!doctype html>
 <html lang="en">
 <head>
-<meta charset="utf-8">
-<meta name="viewport" content="width=device-width, initial-scale=1">
 <title>Support — TallyBin</title>
 <meta name="description" content="Help with TallyBin: contact, backups, moving devices, PINs and subscriptions.">
+<!-- head:start (tools/build.py) -->
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="color-scheme" content="light dark">
+<meta name="theme-color" content="#14453A">
+<link rel="icon" href="assets/brand/favicon.svg" type="image/svg+xml">
+<link rel="icon" href="assets/brand/favicon-32.png" sizes="32x32" type="image/png">
+<link rel="apple-touch-icon" href="assets/brand/apple-touch-icon.png">
+<link rel="preload" href="assets/fonts/inter-var-latin.woff2" as="font" type="font/woff2" crossorigin>
 <link rel="stylesheet" href="style.css">
+<meta property="og:type" content="website">
+<meta property="og:site_name" content="TallyBin">
+<meta property="og:title" content="Support — TallyBin">
+<meta property="og:description" content="Help with TallyBin: contact, backups, moving devices, PINs and subscriptions.">
+<meta property="og:url" content="https://dstricklandsds.github.io/tallybin-site/support.html">
+<meta property="og:image" content="https://dstricklandsds.github.io/tallybin-site/assets/brand/og-image.jpg">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta property="og:image:alt" content="TallyBin: Know what’s on the shelf. Keep it on your device. Coming soon to the App Store.">
+<meta name="twitter:card" content="summary_large_image">
+<script>document.documentElement.classList.add("js")</script>
+<script src="site.js" defer></script>
+<!-- head:end -->
 </head>
 <body>
-<header>
-  <a class="brand" href="index.html">TallyBin</a>
-  <nav><a href="privacy.html">Privacy</a><a href="terms.html">Terms</a><a href="support.html" aria-current="page">Support</a></nav>
+<!-- header:start (tools/build.py) -->
+<a class="skip" href="#main">Skip to content</a>
+<header class="site-header">
+  <div class="wrap">
+    <a class="brand" href="index.html" aria-label="TallyBin home"><svg viewBox="0 0 64 64" aria-hidden="true" focusable="false"><rect width="64" height="64" rx="14" fill="#1F6F5C"/><path d="M17.28 19.13V44.75M26.25 19.13V44.75M35.19 19.13V44.75M44.13 19.13V44.75M12.81 43.56 48.63 20.44" fill="none" stroke="#fff" stroke-width="4.8" stroke-linecap="round"/></svg><span class="brand-text">TallyBin</span></a>
+    <nav class="site-nav" aria-label="Main">
+      <a href="features.html">Features</a>
+      <a href="pricing.html">Pricing</a>
+      <a href="privacy.html">Privacy</a>
+      <a href="support.html" aria-current="page">Support</a>
+    </nav>
+  </div>
 </header>
-<main>
-<h1>Support</h1>
+<!-- header:end -->
+<main id="main">
+<section class="page-hero" aria-labelledby="page-title">
+  <div class="wrap">
+    <p class="eyebrow">Help</p>
+    <h1 id="page-title">Support</h1>
+  </div>
+</section>
+<article class="doc">
 
 <div class="summary">
   <p><strong>Email: [[CONTACT EMAIL]]</strong></p>
@@ -22,7 +58,14 @@
 
 <p>TallyBin also has built-in help, in the app’s Settings under Help.</p>
 
-<h2>Your data</h2>
+<div class="help-grid">
+  <a class="card" href="#data"><strong>Your data</strong><span>Where it’s stored, backups, new devices, deleting</span></a>
+  <a class="card" href="#pins"><strong>Sign-in and PINs</strong><span>Forgotten PINs, for staff and admins</span></a>
+  <a class="card" href="#subscriptions"><strong>Subscriptions</strong><span>Free, Plus and Pro, cancelling, refunds</span></a>
+  <a class="card" href="#permissions"><strong>Permissions and alerts</strong><span>Camera, scanner and low-stock notifications</span></a>
+</div>
+
+<h2 id="data">Your data</h2>
 
 <h3>Where is my data stored?</h3>
 <p>Only on your iPhone or iPad. There is no account and no server, and TallyBin works with no connection at all. That also means we cannot see or recover your data, so backups matter.</p>
@@ -31,12 +74,12 @@
 <p>Choose <strong>Back up everything</strong> from the menu behind the app mark, pick what to include, and share the file somewhere that is not this device: Files, iCloud Drive, or email it to yourself. You can turn on backup reminders in Settings.</p>
 
 <h3>How do I move to a new device?</h3>
-<p>Make a backup on the old device, open TallyBin on the new one, and use <strong>Restore backup</strong> in Settings. A restore replaces everything in the app with what the backup holds; it is not a merge. If you subscribe to TallyBin Pro, tap <strong>Restore Purchases</strong> on the new device too, since the subscription belongs to your Apple ID, not to the backup.</p>
+<p>Make a backup on the old device, open TallyBin on the new one, and use <strong>Restore backup</strong> in Settings. A restore replaces everything in the app with what the backup holds; it is not a merge. If you subscribe to TallyBin Plus or Pro, tap <strong>Restore Purchases</strong> on the new device too, since the subscription belongs to your Apple ID, not to the backup.</p>
 
 <h3>How do I delete my data?</h3>
 <p>Delete it in the app, or delete the app, which removes everything it stored on that device. Any backup or export files you shared elsewhere need deleting where you keep them.</p>
 
-<h2>Sign-in and PINs</h2>
+<h2 id="pins">Sign-in and PINs</h2>
 
 <h3>Someone forgot their PIN</h3>
 <p>An admin can reset it in Settings, under Users.</p>
@@ -44,10 +87,10 @@
 <h3>The admin forgot their PIN</h3>
 <p>On the sign-in screen, choose <strong>Forgotten your PIN?</strong>. It clears every person and PIN so the device can be set up again. Your items, history and counts are kept; past work shows as unattributed.</p>
 
-<h2>Subscriptions</h2>
+<h2 id="subscriptions">Subscriptions</h2>
 
 <h3>What is free?</h3>
-<p>Everything, for up to 25 active items. Beyond that, TallyBin Pro is needed to make changes. Viewing, search, reports, CSV export, backups and restore are always free. See the <a href="terms.html">Terms of Use</a> for details.</p>
+<p>The everyday features, for one person and up to 25 active items: scanning, adjustments, low-stock alerts, counts, reports, CSV export and backups. TallyBin Plus removes the item limit; TallyBin Pro adds team users with PINs, suppliers and CSV import. Viewing, search, reports, CSV export, backups and restore are always free, with or without a subscription. See <a href="pricing.html">Pricing</a> and the <a href="terms.html">Terms of Use</a> for details.</p>
 
 <h3>How do I cancel?</h3>
 <p>Open the Settings app, tap your name, then <strong>Subscriptions</strong>, and choose TallyBin. Cancel at least 24 hours before the current period ends to avoid the next charge.</p>
@@ -55,19 +98,49 @@
 <h3>How do I get a refund?</h3>
 <p>Apple handles all payments, so refunds are requested from Apple at <a href="https://reportaproblem.apple.com/">reportaproblem.apple.com</a>.</p>
 
-<h3>I subscribed but the app doesn’t show Pro</h3>
+<h3>I subscribed but the app doesn’t show my plan</h3>
 <p>Tap <strong>Restore Purchases</strong> in the app while signed in to the Apple ID you subscribed with.</p>
 
-<h2>Permissions and notifications</h2>
+<h2 id="permissions">Permissions and notifications</h2>
 
 <h3>The camera or barcode scanner doesn’t open</h3>
 <p>Check that TallyBin is allowed to use the camera: Settings app → TallyBin → Camera.</p>
 
 <h3>I’m not getting low-stock alerts</h3>
 <p>Check that alerts are on in TallyBin’s Settings and that notifications are allowed in the Settings app → TallyBin → Notifications. The digest is worked out from your stock the last time the app was open, because iOS does not let apps recount in the background.</p>
+</article>
 </main>
-<footer>
-  <p>© 2026 [[Strickland Digital Studios LLC — confirm legal name]] · <a href="privacy.html">Privacy</a> · <a href="terms.html">Terms</a> · <a href="support.html">Support</a></p>
+<!-- footer:start (tools/build.py) -->
+<footer class="site-footer">
+  <div class="wrap">
+    <div class="footer-brand">
+      <a class="brand" href="index.html"><svg viewBox="0 0 64 64" aria-hidden="true" focusable="false"><rect width="64" height="64" rx="14" fill="#1F6F5C"/><path d="M17.28 19.13V44.75M26.25 19.13V44.75M35.19 19.13V44.75M44.13 19.13V44.75M12.81 43.56 48.63 20.44" fill="none" stroke="#fff" stroke-width="4.8" stroke-linecap="round"/></svg>TallyBin</a>
+      <p>Offline-first inventory for iPhone and iPad. No account, no server, nothing sent anywhere. Coming soon to the App Store.</p>
+    </div>
+    <div class="footer-cols">
+      <div>
+        <h2>TallyBin</h2>
+        <ul>
+          <li><a href="index.html">Home</a></li>
+          <li><a href="features.html">Features</a></li>
+          <li><a href="pricing.html">Pricing</a></li>
+        </ul>
+      </div>
+      <div>
+        <h2>Help and legal</h2>
+        <ul>
+          <li><a href="support.html">Support</a></li>
+          <li><a href="privacy.html">Privacy Policy</a></li>
+          <li><a href="terms.html">Terms of Use</a></li>
+        </ul>
+      </div>
+    </div>
+    <div class="footer-legal">
+      <p>A Strickland Digital Studios app.</p>
+      <p>© 2026 [[Strickland Digital Studios LLC — confirm legal name]]. Apple, iPhone and iPad are trademarks of Apple Inc. This site sets no cookies and loads nothing from anyone else.</p>
+    </div>
+  </div>
 </footer>
+<!-- footer:end -->
 </body>
 </html>

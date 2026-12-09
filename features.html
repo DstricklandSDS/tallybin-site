@@ -1,0 +1,449 @@
+<!doctype html>
+<html lang="en">
+<head>
+<title>Features — TallyBin</title>
+<meta name="description" content="Everything TallyBin does: barcode scanning, stock adjustments with reasons, low-stock alerts, counts with variances, suppliers, team PINs, reports, CSV and backups. All on your iPhone or iPad.">
+<!-- head:start (tools/build.py) -->
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="color-scheme" content="light dark">
+<meta name="theme-color" content="#14453A">
+<link rel="icon" href="assets/brand/favicon.svg" type="image/svg+xml">
+<link rel="icon" href="assets/brand/favicon-32.png" sizes="32x32" type="image/png">
+<link rel="apple-touch-icon" href="assets/brand/apple-touch-icon.png">
+<link rel="preload" href="assets/fonts/inter-var-latin.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="stylesheet" href="style.css">
+<meta property="og:type" content="website">
+<meta property="og:site_name" content="TallyBin">
+<meta property="og:title" content="Features — TallyBin">
+<meta property="og:description" content="Everything TallyBin does: barcode scanning, stock adjustments with reasons, low-stock alerts, counts with variances, suppliers, team PINs, reports, CSV and backups. All on your iPhone or iPad.">
+<meta property="og:url" content="https://dstricklandsds.github.io/tallybin-site/features.html">
+<meta property="og:image" content="https://dstricklandsds.github.io/tallybin-site/assets/brand/og-image.jpg">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta property="og:image:alt" content="TallyBin: Know what’s on the shelf. Keep it on your device. Coming soon to the App Store.">
+<meta name="twitter:card" content="summary_large_image">
+<script>document.documentElement.classList.add("js")</script>
+<script src="site.js" defer></script>
+<!-- head:end -->
+</head>
+<body>
+<!-- header:start (tools/build.py) -->
+<a class="skip" href="#main">Skip to content</a>
+<header class="site-header">
+  <div class="wrap">
+    <a class="brand" href="index.html" aria-label="TallyBin home"><svg viewBox="0 0 64 64" aria-hidden="true" focusable="false"><rect width="64" height="64" rx="14" fill="#1F6F5C"/><path d="M17.28 19.13V44.75M26.25 19.13V44.75M35.19 19.13V44.75M44.13 19.13V44.75M12.81 43.56 48.63 20.44" fill="none" stroke="#fff" stroke-width="4.8" stroke-linecap="round"/></svg><span class="brand-text">TallyBin</span></a>
+    <nav class="site-nav" aria-label="Main">
+      <a href="features.html" aria-current="page">Features</a>
+      <a href="pricing.html">Pricing</a>
+      <a href="privacy.html">Privacy</a>
+      <a href="support.html">Support</a>
+    </nav>
+  </div>
+</header>
+<!-- header:end -->
+<main id="main">
+
+<section class="page-hero" aria-labelledby="page-title">
+  <div class="wrap">
+    <p class="eyebrow">Features</p>
+    <h1 id="page-title">Everything you need to keep a true tally.</h1>
+    <p class="lede">TallyBin runs entirely on your iPhone or iPad. Here is what it does, in plain terms, and which plan each part comes with.</p>
+  </div>
+</section>
+
+<nav class="chips" aria-label="Features on this page">
+  <ul>
+    <li><a href="#scanning">Scanning</a></li>
+    <li><a href="#adjustments">Adjustments</a></li>
+    <li><a href="#alerts">Low-stock alerts</a></li>
+    <li><a href="#counts">Counts</a></li>
+    <li><a href="#suppliers">Suppliers</a></li>
+    <li><a href="#team">Team and PINs</a></li>
+    <li><a href="#reports">Reports and CSV</a></li>
+    <li><a href="#backups">Backups</a></li>
+    <li><a href="#privacy">Privacy</a></li>
+  </ul>
+</nav>
+
+<!-- 1. Scanning -->
+<section class="feature" id="scanning" aria-labelledby="scanning-title">
+  <div class="wrap">
+    <figure class="media" data-label="new-item scanning animation">
+      <div class="device device-phone">
+        <div class="screen">
+          <div class="m m-scan" aria-hidden="true">
+            <div class="m-viewfinder"><span class="m-corners"></span><span class="m-laser"></span></div>
+            <div class="m-sheet">
+              <b>New barcode</b>
+              <span class="m-sub">5 012345 678900 isn’t in your inventory yet.</span>
+              <div class="m-btn" style="margin:0">Create item with this barcode</div>
+              <div class="m-btn alt">Scan again</div>
+            </div>
+          </div>
+          <img class="real real-poster" src="assets/media/scan-new-item-loop.webp" alt="TallyBin’s scanner offering to create a new item from an unknown barcode." width="1320" height="2868" loading="lazy">
+          <video class="real" autoplay muted loop playsinline preload="none" poster="assets/media/scan-new-item-loop.webp" aria-label="Scanning an unknown barcode in TallyBin, then creating a new item with the barcode already filled in.">
+            <source src="assets/media/scan-new-item-loop.mp4" type="video/mp4">
+          </video>
+        </div>
+      </div>
+      <figcaption>Scan an unknown barcode and TallyBin offers to create the item.</figcaption>
+    </figure>
+    <div>
+      <div class="tier-line"><span class="tier tier-all">Every plan</span></div>
+      <h2 id="scanning-title">Barcode scanning</h2>
+      <p>Point your iPhone or iPad camera at a barcode. If TallyBin knows it, the item opens, ready to add or remove stock. If it doesn’t, TallyBin offers to create a new item with the barcode already filled in.</p>
+      <ul class="specifics">
+        <li><strong>Read on the device</strong><span>Scanning uses Apple’s built-in frameworks. The camera image never leaves your iPhone or iPad.</span></li>
+        <li><strong>Scan to adjust</strong><span>Go from barcode to “remove 5, used” in a couple of taps, standing at the shelf.</span></li>
+        <li><strong>Search everything at once</strong><span>No barcode? Search across name, SKU, barcode, item number, location and supplier from one box.</span></li>
+      </ul>
+    </div>
+  </div>
+</section>
+
+<!-- 2. Adjustments -->
+<section class="feature" id="adjustments" aria-labelledby="adjustments-title">
+  <div class="wrap">
+    <figure class="media" data-label="item history">
+      <div class="device device-phone">
+        <div class="screen">
+          <div class="m" aria-hidden="true">
+            <div class="m-bar"><div><div class="m-title">Copper elbow 1/2 in</div><div class="m-sub">CE-12 · Shelf A</div></div></div>
+            <div class="m-card"><span class="m-sub">On hand</span><div class="m-big">38</div><span class="m-sub">Low-stock threshold 20</span></div>
+            <div class="m-sub" style="font-weight:700">History</div>
+            <div class="m-list">
+              <div class="m-row"><span class="m-name"><b>Used · Job: 14 Mill Lane</b><i>Sam · Today 10:42</i></span><span class="m-qty m-minus">−6</span></div>
+              <div class="m-row"><span class="m-name"><b>Received</b><i>Priya · Mon 08:15</i></span><span class="m-qty m-plus">+50</span></div>
+              <div class="m-row"><span class="m-name"><b>Damaged</b><i>Tom · Fri 16:03</i></span><span class="m-qty m-minus">−2</span></div>
+              <div class="m-row"><span class="m-name"><b>Count: Month-end count</b><i>Priya · 28 Feb</i></span><span class="m-qty m-minus">−4</span></div>
+            </div>
+          </div>
+          <img class="real" src="assets/media/adjust-history.webp" alt="An item in TallyBin with its on-hand quantity and a history of adjustments, each with a reason and a time." width="1320" height="2868" loading="lazy">
+        </div>
+      </div>
+      <figcaption>Every change records what, when and why.</figcaption>
+    </figure>
+    <div>
+      <div class="tier-line"><span class="tier tier-all">Every plan</span></div>
+      <h2 id="adjustments-title">Stock adjustments with reasons</h2>
+      <p>Add or remove stock in a couple of taps and say why. Months later you can still see not just that six went, but whether they were used, sold, damaged or lost.</p>
+      <ul class="specifics">
+        <li><strong>A full history for every item</strong><span>Each movement keeps its quantity, reason and time. Counts are recorded in the same history.</span></li>
+        <li><strong>Who did it, on Pro</strong><span>With team users, every adjustment also records the person who made it.</span></li>
+        <li><strong>More than a number</strong><span>Items carry photos, a location, SKU, item number, expiry date, notes and a low-stock threshold. Archive old items without losing their history.</span></li>
+      </ul>
+    </div>
+  </div>
+</section>
+
+<!-- 3. Alerts -->
+<section class="feature" id="alerts" aria-labelledby="alerts-title">
+  <div class="wrap">
+    <figure class="media" data-label="low-stock list">
+      <div class="device device-phone">
+        <div class="screen">
+          <div class="m" aria-hidden="true">
+            <div class="m-bar"><div><div class="m-title">Low stock</div><div class="m-sub">8 items at or below threshold</div></div></div>
+            <div class="m-pills"><span class="m-pill">All 40</span><span class="m-pill on">Low stock 8</span><span class="m-pill">Expiring 2</span></div>
+            <div class="m-list">
+              <div class="m-row"><span class="m-thumb t2"></span><span class="m-name"><b>Push-to-connect elbow 3/4 in</b><i>Van 2 · threshold 6</i></span><span class="m-qty">0<span class="m-chip m-out">OUT</span></span></div>
+              <div class="m-row"><span class="m-thumb t5"></span><span class="m-name"><b>Circuit breaker 20A 1-pole</b><i>Back room · threshold 4</i></span><span class="m-qty">0<span class="m-chip m-out">OUT</span></span></div>
+              <div class="m-row"><span class="m-thumb"></span><span class="m-name"><b>Copper elbow 3/4 in</b><i>Shelf A · threshold 12</i></span><span class="m-qty">8<span class="m-chip m-low">LOW</span></span></div>
+              <div class="m-row"><span class="m-thumb t3"></span><span class="m-name"><b>PVC cement 8 oz</b><i>Shelf B · threshold 4</i></span><span class="m-qty">3<span class="m-chip m-low">LOW</span></span></div>
+              <div class="m-row"><span class="m-thumb t4"></span><span class="m-name"><b>Lever connector 3-port (50)</b><i>Van 1 · threshold 3</i></span><span class="m-qty">2<span class="m-chip m-low">LOW</span></span></div>
+            </div>
+          </div>
+          <img class="real" src="assets/media/low-stock-list.webp" alt="TallyBin’s item list filtered to low and out-of-stock items." width="1320" height="2868" loading="lazy">
+        </div>
+      </div>
+      <figcaption>Tap the notification and the list opens filtered to what needs ordering.</figcaption>
+    </figure>
+    <div>
+      <div class="tier-line"><span class="tier tier-all">Every plan</span></div>
+      <h2 id="alerts-title">Low-stock alerts</h2>
+      <p>Set a threshold on each item. Once a day, at the time you choose, one notification sums up everything at or below its threshold, so reordering is a single list rather than a surprise.</p>
+      <ul class="specifics">
+        <li><strong>One digest, not a stream</strong><span>A single daily notification, scheduled on the device. It can name up to three items; you control what the lock screen shows in iOS settings.</span></li>
+        <li><strong>Straight to the list</strong><span>Tapping the notification opens TallyBin with the list already filtered to low stock.</span></li>
+        <li><strong>Leave it at zero to ignore</strong><span>Items without a threshold are never reported as low. The digest uses your stock as of the last time the app was open, because iOS doesn’t let apps recount in the background.</span></li>
+      </ul>
+    </div>
+  </div>
+</section>
+
+<!-- 4. Counts -->
+<section class="feature" id="counts" aria-labelledby="counts-title">
+  <div class="wrap has-tablet">
+    <figure class="media is-tablet" data-label="stock count animation">
+      <div class="device device-tablet">
+        <div class="screen">
+          <div class="m" aria-hidden="true">
+            <div class="m-bar"><div><div class="m-title">Month-end count</div><div class="m-sub">Van 1 · Blind count · 2 of 7 counted</div></div><img class="m-mark" src="assets/brand/tallybin-mark.svg" alt=""></div>
+            <div class="m-cols">
+              <div class="m-list">
+                <div class="m-row"><span class="m-name"><b>Compression coupling 1/2 in</b><i>Counted 16</i></span></div>
+                <div class="m-row"><span class="m-name"><b>Shutoff valve 1/2 in</b><i>Counted 4</i></span></div>
+                <div class="m-row" style="background:var(--brand-soft)"><span class="m-name"><b>Thread seal tape 1/2 in</b><i>Counting…</i></span></div>
+                <div class="m-row"><span class="m-name"><b>Junction box 4 in square</b><i>Not counted</i></span></div>
+                <div class="m-row"><span class="m-name"><b>Lever connector 3-port (50)</b><i>Not counted</i></span></div>
+              </div>
+              <div class="m-card" style="display:flex;flex-direction:column;gap:.6em">
+                <b style="font-size:1.3em">Thread seal tape 1/2 in</b>
+                <span class="m-sub">Van 1 · TT-12 · Expected quantity hidden</span>
+                <div class="m-big" style="text-align:center;font-size:3.6em">42</div>
+                <div class="m-steps"><span>−1</span><span>+1</span><span>+5</span><span>+10</span></div>
+                <div class="m-btn">Save and next</div>
+              </div>
+            </div>
+          </div>
+          <img class="real real-poster" src="assets/media/count-loop.webp" alt="A blind stock count on iPad: item 1 of 7, Compression coupling 1/2 in, with 18 entered." width="2752" height="2064" loading="lazy">
+          <video class="real" autoplay muted loop playsinline preload="none" poster="assets/media/count-loop.webp" aria-label="Counting items in a van on iPad, seeing that one is a unit short of the expected quantity, then being asked to apply the count.">
+            <source src="assets/media/count-loop.mp4" type="video/mp4">
+          </video>
+        </div>
+      </div>
+      <figcaption>A blind count of one van on iPad.</figcaption>
+    </figure>
+    <div>
+      <div class="tier-line"><span class="tier tier-all">Every plan</span></div>
+      <h2 id="counts-title">Stock counts with variances</h2>
+      <p>Walk the shelves, enter what you find, and see exactly where the count differs from what TallyBin expected. Apply it and the differences are recorded in each item’s history.</p>
+      <ul class="specifics">
+        <li><strong>Count what you need</strong><span>Everything, low stock only, or one location such as a single van or shelf. Good for spot checks, month-end counts and year-end stocktakes.</span></li>
+        <li><strong>Blind by default</strong><span>The expected figure stays hidden until you enter yours, so a count catches mistakes rather than confirming them.</span></li>
+        <li><strong>Stop and pick up later</strong><span>Leave a count part-way and resume it. Review every variance before you apply it, and find it later in the count variances report.</span></li>
+      </ul>
+    </div>
+  </div>
+</section>
+
+<!-- 5. Suppliers -->
+<section class="feature" id="suppliers" aria-labelledby="suppliers-title">
+  <div class="wrap">
+    <figure class="media" data-label="supplier">
+      <div class="device device-phone">
+        <div class="screen">
+          <div class="m" aria-hidden="true">
+            <div class="m-bar"><div><div class="m-title">Northgate Plumbing Supply</div><div class="m-sub">Dana Okafor</div></div></div>
+            <div class="m-list">
+              <div class="m-row"><span class="m-name"><b>Phone</b><i>Tap to call</i></span></div>
+              <div class="m-row"><span class="m-name"><b>Email</b><i>Tap to write</i></span></div>
+              <div class="m-row"><span class="m-name"><b>Notes</b><i>Account number on invoices</i></span></div>
+            </div>
+            <div class="m-sub" style="font-weight:700">Low stock from this supplier</div>
+            <div class="m-list">
+              <div class="m-row"><span class="m-name"><b>Push-to-connect elbow 3/4 in</b><i>Van 2</i></span><span class="m-qty">0<span class="m-chip m-out">OUT</span></span></div>
+              <div class="m-row"><span class="m-name"><b>Copper elbow 3/4 in</b><i>Shelf A</i></span><span class="m-qty">8<span class="m-chip m-low">LOW</span></span></div>
+              <div class="m-row"><span class="m-name"><b>PVC cement 8 oz</b><i>Shelf B</i></span><span class="m-qty">3<span class="m-chip m-low">LOW</span></span></div>
+            </div>
+          </div>
+          <img class="real" src="assets/media/supplier-detail.webp" alt="A supplier in TallyBin with contact details and the items bought from them, with low quantities in red." width="1320" height="2868" loading="lazy">
+        </div>
+      </div>
+      <figcaption>A supplier, their contact details and what to order from them.</figcaption>
+    </figure>
+    <div>
+      <div class="tier-line"><span class="tier tier-pro">Pro</span></div>
+      <h2 id="suppliers-title">Suppliers</h2>
+      <p>Keep the people you buy from next to the items you buy from them: contact name, phone number, email address and notes, one tap from a call.</p>
+      <ul class="specifics">
+        <li><strong>One order per supplier</strong><span>The low stock report groups shortages by supplier, so a list of problems becomes a phone call to each.</span></li>
+        <li><strong>Searchable</strong><span>Type a supplier’s name in search to see everything you buy from them.</span></li>
+        <li><strong>Protected changes</strong><span>Removing a supplier needs an admin PIN.</span></li>
+      </ul>
+    </div>
+  </div>
+</section>
+
+<!-- 6. Team -->
+<section class="feature" id="team" aria-labelledby="team-title">
+  <div class="wrap has-tablet">
+    <figure class="media is-tablet" data-label="team sign-in animation">
+      <div class="device device-tablet">
+        <div class="screen">
+          <div class="m m-pin" aria-hidden="true">
+            <img class="m-mark" src="assets/brand/tallybin-mark.svg" alt="" style="margin-top:.6em">
+            <b style="font-size:1.3em">Who’s using TallyBin?</b>
+            <div class="m-avatars"><span class="m-avatar a1">S</span><span class="m-avatar a2">P</span><span class="m-avatar">T</span></div>
+            <span class="m-sub">Sam · Enter your PIN</span>
+            <div class="m-dots"><i class="f"></i><i class="f"></i><i></i><i></i></div>
+            <div class="m-keys" style="width:36%"><span>1</span><span>2</span><span>3</span><span>4</span><span>5</span><span>6</span><span>7</span><span>8</span><span>9</span><span>0</span></div>
+          </div>
+          <img class="real real-poster" src="assets/media/team-pin-loop.webp" alt="TallyBin’s sign-in screen on iPad, asking who is using it and listing three team members." width="2752" height="2064" loading="lazy">
+          <video class="real" autoplay muted loop playsinline preload="none" poster="assets/media/team-pin-loop.webp" aria-label="A team member signing in to TallyBin on a shared iPad with their PIN, making an adjustment, and the activity list showing their name.">
+            <source src="assets/media/team-pin-loop.mp4" type="video/mp4">
+          </video>
+        </div>
+      </div>
+      <figcaption>Sam, Priya and Tom share one iPad, each with a PIN.</figcaption>
+    </figure>
+    <div>
+      <div class="tier-line"><span class="tier tier-pro">Pro</span></div>
+      <h2 id="team-title">Team users, PINs and who did what</h2>
+      <p>Share one iPhone or iPad between several people. Each has their own PIN, and every adjustment and count records who made it, so questions about the stock have an answer.</p>
+      <ul class="specifics">
+        <li><strong>Hand over safely</strong><span>After time away TallyBin asks for a PIN again, so the next person doesn’t work under your name.</span></li>
+        <li><strong>Admins for the risky parts</strong><span>Admins manage users and reset PINs. Restoring a backup or deleting an item for good needs an admin PIN.</span></li>
+        <li><strong>Honest about what a PIN is</strong><span>PINs are for knowing who did what, not a safe. Your device passcode protects the data itself.</span></li>
+      </ul>
+    </div>
+  </div>
+</section>
+
+<!-- 7. Reports -->
+<section class="feature" id="reports" aria-labelledby="reports-title">
+  <div class="wrap has-tablet">
+    <figure class="media is-tablet" data-label="reports">
+      <div class="device device-tablet">
+        <div class="screen">
+          <div class="m" aria-hidden="true">
+            <div class="m-bar"><div><div class="m-title">Low stock and reordering</div><div class="m-sub">Harbor Lane Trades · grouped by supplier</div></div><span class="m-pill on">Export CSV</span></div>
+            <div class="m-cols">
+              <div class="m-list">
+                <div class="m-row"><span class="m-name"><b>Stock on hand</b></span></div>
+                <div class="m-row" style="background:var(--brand-soft)"><span class="m-name"><b>Low stock and reordering</b></span></div>
+                <div class="m-row"><span class="m-name"><b>Expiring stock</b></span></div>
+                <div class="m-row"><span class="m-name"><b>Dead stock</b></span></div>
+                <div class="m-row"><span class="m-name"><b>Movement history</b></span></div>
+                <div class="m-row"><span class="m-name"><b>Count variances</b></span></div>
+              </div>
+              <div class="m-list">
+                <div class="m-row" style="background:var(--app-bg)"><span class="m-name"><b>Northgate Plumbing Supply</b></span></div>
+                <div class="m-row"><span class="m-name"><b>Push-to-connect elbow 3/4 in</b></span><span class="m-qty">0 / 6</span></div>
+                <div class="m-row"><span class="m-name"><b>Copper elbow 3/4 in</b></span><span class="m-qty">8 / 12</span></div>
+                <div class="m-row" style="background:var(--app-bg)"><span class="m-name"><b>Brightline Electrical Wholesale</b></span></div>
+                <div class="m-row"><span class="m-name"><b>Circuit breaker 20A 1-pole</b></span><span class="m-qty">0 / 4</span></div>
+                <div class="m-row"><span class="m-name"><b>Lever connector 3-port (50)</b></span><span class="m-qty">2 / 3</span></div>
+              </div>
+            </div>
+          </div>
+          <img class="real" src="assets/media/reports-ipad.webp" alt="TallyBin’s six reports on iPad, each with its own CSV export. Low stock and reordering shows 8 items short across 3 suppliers." width="2752" height="2064" loading="lazy">
+        </div>
+      </div>
+      <figcaption>Six reports, each exportable as CSV.</figcaption>
+    </figure>
+    <div>
+      <div class="tier-line"><span class="tier tier-all">Reports and export: every plan</span><span class="tier tier-pro">CSV import: Pro</span></div>
+      <h2 id="reports-title">Reports, CSV export and import</h2>
+      <p>Six reports answer the everyday questions: what you have, what to reorder, what’s expiring, what isn’t moving, what changed and where counts were out. Export any of them, or your whole item list, as CSV for a spreadsheet.</p>
+      <ul class="specifics">
+        <li><strong>The six reports</strong><span>Stock on hand, low stock and reordering, expiring stock, dead stock, movement history and count variances.</span></li>
+        <li><strong>CSV files named for you</strong><span>Exports are named with your company and the date, and go wherever you share them.</span></li>
+        <li><strong>Import with a safety net (Pro)</strong><span>Bring items in from a spreadsheet with a preview before anything changes, and undo the last import in one tap.</span></li>
+      </ul>
+    </div>
+  </div>
+</section>
+
+<!-- 8. Backups -->
+<section class="feature" id="backups" aria-labelledby="backups-title">
+  <div class="wrap">
+    <figure class="media" data-label="backup">
+      <div class="device device-phone">
+        <div class="screen">
+          <div class="m" aria-hidden="true">
+            <div class="m-bar"><div><div class="m-title">Back up everything</div><div class="m-sub">Choose what to include</div></div></div>
+            <div class="m-card">
+              <div class="m-toggle"><span>Items, history and counts</span><span class="m-switch"></span></div>
+              <div class="m-toggle"><span>Photos</span><span class="m-switch"></span></div>
+              <div class="m-toggle"><span>Suppliers and company details</span><span class="m-switch"></span></div>
+              <div class="m-toggle"><span>Users and PINs</span><span class="m-switch off"></span></div>
+            </div>
+            <div class="m-card m-file"><span class="doc-icon"></span><span class="m-name"><b>Harbor Lane Trades backup</b><i>One file, ready to share</i></span></div>
+            <div class="m-card"><div class="m-apps"><span style="--a:#1F6F5C">Files</span><span style="--a:#3B82F6">AirDrop</span><span style="--a:#5D7480">Mail</span><span style="--a:#F5A524">More</span></div></div>
+            <div class="m-btn">Share backup</div>
+          </div>
+          <img class="real" src="assets/media/backup-share.webp" alt="The iOS share sheet open over TallyBin’s item list, with a backup file ready to save or send." width="1320" height="2868" loading="lazy">
+        </div>
+      </div>
+      <figcaption>One file, kept wherever you choose.</figcaption>
+    </figure>
+    <div>
+      <div class="tier-line"><span class="tier tier-all">Every plan, always free</span></div>
+      <h2 id="backups-title">Backups and moving devices</h2>
+      <p>Because there’s no TallyBin server, your backup is the copy that matters. TallyBin makes one file with your whole inventory and hands it to the share sheet, so you keep it in Files, iCloud Drive, AirDrop or email.</p>
+      <ul class="specifics">
+        <li><strong>Everything in one file</strong><span>Items, photos, history, counts, suppliers and company details. Including users and their hashed PINs is up to you.</span></li>
+        <li><strong>New phone or iPad</strong><span>Restore the backup on the new device. A restore replaces what’s there rather than merging. Then tap Restore Purchases to bring your subscription across.</span></li>
+        <li><strong>Reminders</strong><span>Turn on backup reminders in Settings so the file never gets too old.</span></li>
+      </ul>
+    </div>
+  </div>
+</section>
+
+<!-- 9. Privacy -->
+<section class="feature" id="privacy" aria-labelledby="privacy-title">
+  <div class="wrap">
+    <figure class="media" data-label="privacy help">
+      <div class="device device-phone">
+        <div class="screen">
+          <div class="m" aria-hidden="true">
+            <div class="m-bar"><div><div class="m-title">Where your data lives</div><div class="m-sub">Help</div></div></div>
+            <div class="m-card"><b>On this device</b><br><span class="m-sub">Items, photos, history, counts, suppliers and users are stored in TallyBin’s private storage on this iPhone.</span></div>
+            <div class="m-card"><b>Nothing is sent to a server</b><br><span class="m-sub">TallyBin has no account and works with no connection at all.</span></div>
+            <div class="m-card"><b>Backups are your copy</b><br><span class="m-sub">We can’t recover your data, so keep a recent backup somewhere else.</span></div>
+          </div>
+          <img class="real" src="assets/media/privacy-help.webp" alt="TallyBin’s in-app help page explaining that data stays on the device." width="1320" height="2868" loading="lazy">
+        </div>
+      </div>
+      <figcaption>TallyBin’s own help says the same thing.</figcaption>
+    </figure>
+    <div>
+      <div class="tier-line"><span class="tier tier-all">Every plan</span></div>
+      <h2 id="privacy-title">Privacy: nothing leaves the device</h2>
+      <p>TallyBin has no account, no server, no analytics, no ads and no tracking. It works with no connection at all. Data leaves your device only when you choose to share a backup or export.</p>
+      <ul class="specifics">
+        <li><strong>Data Not Collected</strong><span>We don’t collect anything, so there’s nothing for us to lose, sell or look at.</span></li>
+        <li><strong>Subscriptions through Apple only</strong><span>Apple handles payment. We never see your name, Apple ID or card.</span></li>
+        <li><strong>You’re in control</strong><span>Delete it in the app, or delete the app, and it’s gone from that device. <a href="privacy.html">Read the Privacy Policy</a>.</span></li>
+      </ul>
+    </div>
+  </div>
+</section>
+
+<section class="section cta-band" aria-labelledby="cta-title">
+  <div class="wrap">
+    <div class="card">
+      <h2 id="cta-title">Start free, with 25 items</h2>
+      <p>Try TallyBin with your own stock before you pay anything. Plus and Pro add unlimited items and team features, each with a 2-week free trial.</p>
+      <p style="margin:1.5rem 0 0"><a class="btn btn-light" href="pricing.html">See plans and pricing</a></p>
+    </div>
+  </div>
+</section>
+
+</main>
+<!-- footer:start (tools/build.py) -->
+<footer class="site-footer">
+  <div class="wrap">
+    <div class="footer-brand">
+      <a class="brand" href="index.html"><svg viewBox="0 0 64 64" aria-hidden="true" focusable="false"><rect width="64" height="64" rx="14" fill="#1F6F5C"/><path d="M17.28 19.13V44.75M26.25 19.13V44.75M35.19 19.13V44.75M44.13 19.13V44.75M12.81 43.56 48.63 20.44" fill="none" stroke="#fff" stroke-width="4.8" stroke-linecap="round"/></svg>TallyBin</a>
+      <p>Offline-first inventory for iPhone and iPad. No account, no server, nothing sent anywhere. Coming soon to the App Store.</p>
+    </div>
+    <div class="footer-cols">
+      <div>
+        <h2>TallyBin</h2>
+        <ul>
+          <li><a href="index.html">Home</a></li>
+          <li><a href="features.html">Features</a></li>
+          <li><a href="pricing.html">Pricing</a></li>
+        </ul>
+      </div>
+      <div>
+        <h2>Help and legal</h2>
+        <ul>
+          <li><a href="support.html">Support</a></li>
+          <li><a href="privacy.html">Privacy Policy</a></li>
+          <li><a href="terms.html">Terms of Use</a></li>
+        </ul>
+      </div>
+    </div>
+    <div class="footer-legal">
+      <p>A Strickland Digital Studios app.</p>
+      <p>© 2026 [[Strickland Digital Studios LLC — confirm legal name]]. Apple, iPhone and iPad are trademarks of Apple Inc. This site sets no cookies and loads nothing from anyone else.</p>
+    </div>
+  </div>
+</footer>
+<!-- footer:end -->
+</body>
+</html>
