@@ -11,8 +11,8 @@ private notes out of it.
       `support@stricklanddigitalstudios.com` arrives, and a reply gets back.
 - [x] The founder has approved the story and quote in `press.html`. Step 3
       can still leave the section out.
-- [ ] You are happy for people to write in from `beta.html`. The page
-      promises a reply, and a TestFlight link when there is one.
+- [ ] You are ready to vet requests from `beta.html`. The page says you read
+      each one and may email or call; it promises nobody a place.
 
 ## 1. Start from the right branch
 
@@ -148,7 +148,7 @@ for p in "" features.html pricing.html beta.html press.html privacy.html terms.h
 This should print nothing. Then, on a real iPhone:
 
 - [ ] Open the home page and see the app preview play.
-- [ ] Open `beta.html`, tap **Email us to join**, and see a filled-in email.
+- [ ] Open `beta.html`, tap **Request to test**, and see a filled-in email.
 - [ ] In TallyBin, open **Settings → About** and tap Privacy Policy, Terms of
       Use and Support.
 - [ ] In TallyBin, open **Settings → Subscription** and tap Terms of Use and

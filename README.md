@@ -13,7 +13,7 @@ loaded from any other host.
 | `privacy.html` | Privacy policy. |
 | `terms.html` | Terms of use, including the Plus and Pro subscription terms. |
 | `support.html` | Contact and FAQ. |
-| `beta.html` | “Help test TallyBin”: who it suits, what testers do, joining by email. |
+| `beta.html` | “Help test TallyBin”: who it suits, what testers do, requesting a place by email (the owner vets every request). |
 | `press.html` | Press kit: facts, logos, screenshots, founder story. |
 
 The app links to `privacy.html`, `terms.html` and `support.html`, and App Store
