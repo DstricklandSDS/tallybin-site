@@ -61,6 +61,7 @@
   .story blockquote { margin: 1.5rem 0; padding: 1rem 1.25rem; border-left: 4px solid var(--green); background: var(--brand-soft); border-radius: 0 12px 12px 0; font-size: 1.1rem; }
   .story blockquote p:last-child { margin-bottom: 0; }
   @media (prefers-color-scheme: dark) { .story blockquote { border-left-color: var(--mint); } }
+  .company-logo { display: block; width: 100%; max-width: 22rem; height: auto; margin-top: 1.5rem; border-radius: 12px; }
   .placeholder { color: var(--accent-ink); }
 </style>
 </head>
@@ -292,13 +293,18 @@
   <div class="wrap story">
     <p class="eyebrow">Founder story</p>
     <h2 id="story">Why TallyBin exists</h2>
-    <p class="placeholder">[[Founder story, two or three short paragraphs in your own words: who you are, where you are based, and what you saw that made you want to build TallyBin.]]</p>
-    <p>TallyBin keeps a running count of what is on the shelf, on the iPhone or iPad people already carry. It needs no account and no signal, so it works in a basement stockroom or the back of a van, and nothing about anyone’s stock leaves the device.</p>
+    <p>Your inventory system should fit the way you work. Too often, it’s the other way around.</p>
+    <p>I graduated with a specialization in ERP software, the big systems companies use to run their inventory and operations. I’ve seen businesses give up a process that worked well because their software couldn’t handle it. Changing the software is sometimes possible, but it can be expensive, and most small businesses don’t have money to keep spending on the system that counts their stock.</p>
+    <p>So I built TallyBin: a high-quality inventory app at a price a small business can afford. It’s made with small businesses in mind, but if you have things to keep track of, it’s for you too.</p>
+    <p>Your data belongs to you. With TallyBin, it stays on your own iPhone or iPad, not on a server that someone else controls. That also means you can keep working wherever you are: at a remote job, in a spot with no Wi-Fi, or when the internet goes down.</p>
     <blockquote>
-      <p class="placeholder">[[A one- or two-sentence quote from the founder.]]</p>
-      <p class="small muted">— <span class="placeholder">[[Founder name]]</span>, <span class="placeholder">[[title, e.g. founder]]</span>, Strickland Digital Studios</p>
+      <p>“Your inventory is your business. You should have total control and ownership of your own data.”</p>
+      <p class="small muted">— Dylan Strickland, Head of Operations, Strickland Digital Studios</p>
     </blockquote>
-    <p class="placeholder">[[Optional: a founder photo, with credit, saved in assets/media/.]]</p>
+    <picture>
+      <source srcset="assets/brand/sds-logo-horizontal-dark.png" media="(prefers-color-scheme: dark)">
+      <img class="company-logo" src="assets/brand/sds-logo-horizontal.png" alt="The Strickland Digital Studios logo: a round seal with a large S, beside the company name." width="960" height="300" loading="lazy">
+    </picture>
   </div>
 </section>
 

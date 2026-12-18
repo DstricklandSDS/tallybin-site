@@ -9,8 +9,8 @@ private notes out of it.
 - [ ] The attorney has approved `privacy.html` and `terms.html`.
 - [ ] Email sent from an outside account to
       `support@stricklanddigitalstudios.com` arrives, and a reply gets back.
-- [ ] The founder story, quote, name and title in `press.html` are filled in.
-      If they aren't ready, use step 3 to leave the section out.
+- [x] The founder has approved the story and quote in `press.html`. Step 3
+      can still leave the section out.
 - [ ] You are happy for people to write in from `beta.html`. The page
       promises a reply, and a TestFlight link when there is one.
 
@@ -61,7 +61,7 @@ EOF
 Then, by hand, replace the placeholder note in `BRAND.md` (“Credit and legal
 name”) with the real name.
 
-## 3. Only if the founder story isn’t ready
+## 3. Only to leave the founder story out
 
 This takes the whole “Why TallyBin exists” section out of the press page. It
 stays in the git history for later.
