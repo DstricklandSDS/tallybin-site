@@ -53,7 +53,7 @@ fine on hero imagery.
 | Green 100 | `#CDEBE0` | Text and accents on launch green. |
 | Green 50 | `#E6F2ED` | Soft tint for highlighted surfaces (light). |
 | Mint | `#6FD3B8` | Brand green for dark mode: links, buttons, ticks. |
-| Amber | `#F5A524` | Accent. Low-stock badges, “coming soon” pill, focus rings. Always with ink text, never white. |
+| Amber | `#F5A524` | Accent. Low-stock badges, “coming soon” pill, focus rings on dark backgrounds (launch green on light ones). Always with ink text, never white. |
 | Amber 700 | `#8A5200` | Amber as text on light backgrounds. |
 | Amber 50 | `#FFF4DC` | Amber tint (light). |
 | Red 700 | `#B3261E` | Out of stock (light). `#FF8A80` in dark mode. |
