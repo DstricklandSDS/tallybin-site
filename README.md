@@ -13,6 +13,8 @@ loaded from any other host.
 | `privacy.html` | Privacy policy. |
 | `terms.html` | Terms of use, including the Plus and Pro subscription terms. |
 | `support.html` | Contact and FAQ. |
+| `beta.html` | “Help test TallyBin”: who it suits, what testers do, joining by email. |
+| `press.html` | Press kit: facts, logos, screenshots, founder story. |
 
 The app links to `privacy.html`; App Store Connect links to `privacy.html`
 and `support.html`. **Keep those file names**: changing them breaks links

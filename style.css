@@ -224,6 +224,7 @@ strong { font-weight: 700; }
 .cta-band { text-align: center; }
 .cta-band .card { background: linear-gradient(150deg, var(--green-900), var(--green)); color: #FFFFFF; border: 0; padding: 2.75rem 1.5rem; }
 .cta-band h2 { color: #FFFFFF; }
+.cta-band .cta-actions { display: flex; flex-wrap: wrap; justify-content: center; gap: .75rem; margin: 1.5rem auto 0; }
 .cta-band p { color: #D8EEE6; max-width: 36rem; margin-left: auto; margin-right: auto; }
 
 /* ---------- Features page ---------- */
