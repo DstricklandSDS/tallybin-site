@@ -16,10 +16,11 @@ loaded from any other host.
 | `beta.html` | “Help test TallyBin”: who it suits, what testers do, joining by email. |
 | `press.html` | Press kit: facts, logos, screenshots, founder story. |
 
-The app links to `privacy.html`; App Store Connect links to `privacy.html`
-and `support.html`. **Keep those file names**: changing them breaks links
+The app links to `privacy.html`, `terms.html` and `support.html`, and App Store
+Connect uses the same addresses. **Keep those file names**: changing them breaks links
 that are already in shipped builds. Every `[[...]]` is a placeholder to fill
-before launch (`grep -n '\[\[' *.html`).
+before launch (`grep -n '\[\[' *.html`). `GO_LIVE.md` has the
+steps for publishing.
 
 ## Working on it
 
