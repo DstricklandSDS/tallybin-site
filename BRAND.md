@@ -139,10 +139,9 @@ prices vary by country.
 
 ## Credit and legal name
 
-Footer credit on every page: “A Strickland Digital Studios app.” Wherever the
-legal name appears, keep the placeholder
-`[[Strickland Digital Studios LLC — confirm legal name]]` until the LLC is
-formed and its exact registered name is confirmed.
+Footer credit on every page: “A Strickland Digital Studios app.” Until the
+LLC is approved, the site names the publisher as “Strickland Digital Studios”,
+without “LLC”. `GO_LIVE.md` has the steps for putting in the legal name.
 
 ## Regenerating
 

@@ -18,9 +18,8 @@ loaded from any other host.
 
 The app links to `privacy.html`, `terms.html` and `support.html`, and App Store
 Connect uses the same addresses. **Keep those file names**: changing them breaks links
-that are already in shipped builds. Every `[[...]]` is a placeholder to fill
-before launch (`grep -n '\[\[' *.html`). `GO_LIVE.md` has the
-steps for publishing.
+that are already in shipped builds. `GO_LIVE.md` has the steps for putting in
+the LLC's legal name once it is approved.
 
 ## Working on it
 

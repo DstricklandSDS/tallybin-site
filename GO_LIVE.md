@@ -1,8 +1,9 @@
 # Going live
 
-What to do the day the LLC is approved, in order. Run the commands from the
-root of this repository. This file is public, like everything here: keep
-private notes out of it.
+The site went public with the name “Strickland Digital Studios”, because the
+LLC was not approved yet. These are the steps for the day it is, in order.
+Run the commands from the root of this repository. This file is public, like
+everything here: keep private notes out of it.
 
 ## Before that day
 
@@ -14,28 +15,32 @@ private notes out of it.
 - [ ] You are ready to vet requests from `beta.html`. The page says you read
       each one and may email or call; it promises nobody a place.
 
-## 1. Start from the right branch
+## 1. Start from the live site
 
 ```bash
-git switch go-live-ready
+git switch main
+```
+
+```bash
+git pull --ff-only
 ```
 
 ```bash
 git status --short
 ```
 
-The second command should print nothing.
+The last command should print nothing.
 
-## 2. Fill in the legal name and the effective date
+## 2. Put in the legal name and a new effective date
 
-| Find | Replace with | Where |
-|---|---|---|
-| `[[Strickland Digital Studios LLC — confirm legal name]]` | The name exactly as it appears on the approved filing, including any comma before “LLC” | Footer of every page (`tools/partials/footer.html`), `privacy.html` and `terms.html` (top and Contact), `press.html` (fact sheet) |
-| `[[EFFECTIVE DATE]]` | The day you publish, written like `March 3, 2031` | `privacy.html`, `terms.html` (top) |
-| `© 2026` | The current year, if it has changed | `tools/partials/footer.html` |
+The legal name goes wherever the site says who publishes it: the footer of
+every page (`tools/partials/footer.html`), the top and Contact section of
+`privacy.html` and `terms.html`, and “Made by” in `press.html`. Write it
+exactly as it appears on the approved filing, including any comma before
+“LLC”. Other mentions keep the plain studio name.
 
-Put the two real values between the quotes on the first two lines, then run
-the whole block:
+Put the two real values between the quotes on the first two lines, writing the
+date like `March 3, 2031`, then run the whole block:
 
 ```bash
 LEGAL_NAME='PUT THE EXACT LEGAL NAME HERE' \
@@ -46,20 +51,22 @@ name, date = os.environ["LEGAL_NAME"], os.environ["EFFECTIVE_DATE"]
 if "PUT THE" in name + date:
     raise SystemExit("Fill in the two values first.")
 name = html.escape(name, quote=False)
-blank = "[[Strickland Digital Studios LLC — confirm legal name]]"
+now = "Strickland Digital Studios"
+year = datetime.date.today().year
 for f in [*pathlib.Path(".").glob("*.html"), pathlib.Path("tools/partials/footer.html")]:
     old = f.read_text()
-    new = old.replace(f'<span class="placeholder">{blank}</span>', name)
-    new = new.replace(blank, name).replace("[[EFFECTIVE DATE]]", date)
-    new = re.sub(r"© \d{4} ", f"© {datetime.date.today().year} ", new)
+    new = re.sub(rf"© \d{{4}} {now}\.", lambda m: f"© {year} {name}.", old)
+    new = re.sub(rf"Effective [^·<]+ · Published by {now} ", lambda m: f"Effective {date} · Published by {name} ", new)
+    new = new.replace(f"<p>{now}<br>", f"<p>{name}<br>")
+    new = new.replace(f"<dd>{now}</dd>", f"<dd>{now}<br>Legal name: {name}</dd>")
     if new != old:
         f.write_text(new)
         print("filled in", f)
 EOF
 ```
 
-Then, by hand, replace the placeholder note in `BRAND.md` (“Credit and legal
-name”) with the real name.
+It should list all eight pages and the footer. Then, by hand, update “Credit
+and legal name” in `BRAND.md`.
 
 ## 3. Only to leave the founder story out
 
@@ -107,22 +114,10 @@ Open http://localhost:8000/ and press Control-C in the terminal when done.
 
 ## 5. Publish
 
-Merging to `main` and pushing is what makes the site public.
+Pushing `main` is what changes the public site.
 
 ```bash
-git commit -am "Fill in the legal name and effective date"
-```
-
-```bash
-git switch main
-```
-
-```bash
-git pull --ff-only
-```
-
-```bash
-git merge --no-ff go-live-ready -m "Publish the new TallyBin site"
+git commit -am "Put the LLC's legal name on the site"
 ```
 
 ```bash
@@ -158,17 +153,18 @@ This should print nothing. Then, on a real iPhone:
 
 ## If something is wrong
 
-This puts the previous site back:
+This undoes the latest commit on `main`:
 
 ```bash
-git revert -m 1 HEAD --no-edit
+git revert HEAD --no-edit
 ```
 
 ```bash
 git push origin main
 ```
 
-Run it only while the merge is still the latest commit on `main`.
+If the latest commit is the merge that published the new site, use
+`git revert -m 1 HEAD --no-edit` instead.
 
 ## Addresses the app and App Store Connect use
 
