@@ -1,20 +1,56 @@
 <!doctype html>
 <html lang="en">
 <head>
-<meta charset="utf-8">
-<meta name="viewport" content="width=device-width, initial-scale=1">
 <title>Privacy Policy — TallyBin</title>
 <meta name="description" content="TallyBin's privacy policy: the app collects no data. Everything stays on your device.">
+<!-- head:start (tools/build.py) -->
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="color-scheme" content="light dark">
+<meta name="theme-color" content="#14453A">
+<link rel="icon" href="assets/brand/favicon.svg" type="image/svg+xml">
+<link rel="icon" href="assets/brand/favicon-32.png" sizes="32x32" type="image/png">
+<link rel="apple-touch-icon" href="assets/brand/apple-touch-icon.png">
+<link rel="preload" href="assets/fonts/inter-var-latin.woff2" as="font" type="font/woff2" crossorigin>
 <link rel="stylesheet" href="style.css">
+<meta property="og:type" content="website">
+<meta property="og:site_name" content="TallyBin">
+<meta property="og:title" content="Privacy Policy — TallyBin">
+<meta property="og:description" content="TallyBin's privacy policy: the app collects no data. Everything stays on your device.">
+<meta property="og:url" content="https://dstricklandsds.github.io/tallybin-site/privacy.html">
+<meta property="og:image" content="https://dstricklandsds.github.io/tallybin-site/assets/brand/og-image.jpg">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta property="og:image:alt" content="TallyBin: Know what’s on the shelf. Keep it on your device. Coming soon to the App Store.">
+<meta name="twitter:card" content="summary_large_image">
+<script>document.documentElement.classList.add("js")</script>
+<script src="site.js" defer></script>
+<!-- head:end -->
 </head>
 <body>
-<header>
-  <a class="brand" href="index.html">TallyBin</a>
-  <nav><a href="privacy.html" aria-current="page">Privacy</a><a href="terms.html">Terms</a><a href="support.html">Support</a></nav>
+<!-- header:start (tools/build.py) -->
+<a class="skip" href="#main">Skip to content</a>
+<header class="site-header">
+  <div class="wrap">
+    <a class="brand" href="index.html" aria-label="TallyBin home"><svg viewBox="0 0 64 64" aria-hidden="true" focusable="false"><rect width="64" height="64" rx="14" fill="#1F6F5C"/><path d="M17.28 19.13V44.75M26.25 19.13V44.75M35.19 19.13V44.75M44.13 19.13V44.75M12.81 43.56 48.63 20.44" fill="none" stroke="#fff" stroke-width="4.8" stroke-linecap="round"/></svg><span class="brand-text">TallyBin</span></a>
+    <nav class="site-nav" aria-label="Main">
+      <a href="features.html">Features</a>
+      <a href="pricing.html">Pricing</a>
+      <a href="privacy.html" aria-current="page">Privacy</a>
+      <a href="support.html">Support</a>
+    </nav>
+  </div>
 </header>
-<main>
-<h1>Privacy Policy</h1>
-<p class="meta">Effective [[EFFECTIVE DATE]] · Published by [[Strickland Digital Studios LLC — confirm legal name]] (“we”, “us”)</p>
+<!-- header:end -->
+<main id="main">
+<section class="page-hero" aria-labelledby="page-title">
+  <div class="wrap">
+    <p class="eyebrow">Legal</p>
+    <h1 id="page-title">Privacy Policy</h1>
+  </div>
+</section>
+<article class="doc">
+<p class="meta">Effective December 18, 2026 · Published by Strickland Digital Studios (“we”, “us”)</p>
 
 <div class="summary">
   <p><strong>In short: TallyBin does not collect any data.</strong></p>
@@ -33,16 +69,18 @@
   <li>Movement history (who changed what, when, and why) and stock counts.</li>
   <li>Suppliers, including any contact names, phone numbers, email addresses and notes you enter for them.</li>
   <li>Local users you create on the device: their names, whether they are an admin, and their PINs. PINs are never stored as typed; they are stored salted and hashed.</li>
-  <li>Details you enter in Settings, such as your company name, your name, your email address and a profile photo. These are used only for display inside the app and in files you export; they are not sent to us.</li>
+  <li>Details you enter in Settings, such as your company name, industry, your name, your email address and a profile photo. These are used only for display inside the app and in files you export; they are not sent to us.</li>
   <li>App preferences, such as theme, alert times and backup reminders.</li>
-  <li>The expiry date of your TallyBin Pro subscription, if you have one, as last reported by Apple (see section 5).</li>
+  <li>One safety copy of the database, made just before you import a file or restore a backup, so that you can undo it. The next import or restore replaces it.</li>
+  <li>Which TallyBin subscription you have (Plus or Pro), if any, and its expiry date, as last reported by Apple (see section 5).</li>
 </ul>
-<p>None of this is sent to us or to anyone else by the app. TallyBin contains no code that connects to a server of ours, and it works with no internet connection at all.</p>
+<p>None of this is sent to us or to anyone else by the app, so we cannot sell it, share it or use it for advertising. TallyBin contains no code that connects to a server of ours, and tracking your stock needs no internet connection. The app contacts Apple about subscriptions (section 5), and opens pages of this website in your browser when you tap a link to them.</p>
 
 <h3>Things to know about on-device storage</h3>
 <ul>
   <li><strong>Inside the app only.</strong> TallyBin’s database and photos are kept in the app’s private storage. They do not appear in the Files app or in Finder; the only way they leave the app is a backup or export you choose to share.</li>
   <li><strong>Device backups.</strong> If you back up your device with iCloud Backup or to a computer, Apple’s backup may include TallyBin’s data. Those backups are governed by Apple’s terms and your own settings; we have no access to them.</li>
+  <li><strong>PINs are not a lock.</strong> A PIN records who did what on a shared device. It does not protect your data from someone holding your unlocked device; your device passcode does that.</li>
   <li><strong>If you lose your device</strong> and have no backup, we cannot recover your data, because we never had a copy.</li>
 </ul>
 
@@ -67,34 +105,74 @@
 <p>TallyBin contains no analytics or crash-reporting SDKs, no advertising, and no third-party tracking. It does not use the advertising identifier and does not track you across apps or websites.</p>
 <p>Separately from TallyBin, Apple may share crash reports and usage statistics with app developers if you have turned on “Share with App Developers” in your device’s Analytics settings. That sharing is controlled by you and by Apple, is described in Apple’s privacy policy, and does not identify you to us.</p>
 
+<h3>Test versions</h3>
+<p>If you test TallyBin before release, you install it through TestFlight, Apple’s testing app. TestFlight works differently from the App Store: Apple gives us crash logs, information about how the test version is used and any feedback you send through it, and your name and email address if we invited you by email. We use these only to run the test and fix problems. TallyBin itself still sends nothing.</p>
+
 <h2>5. Subscriptions and purchases</h2>
-<p>TallyBin Pro subscriptions are bought, billed and managed by Apple through the App Store. Apple processes the payment; we never receive your name, Apple ID, email address or payment details.</p>
-<p>To know whether you are subscribed, the app asks Apple’s StoreKit on your device and remembers the answer (the product and its expiry date) in a small file on the device. That file is not included in backups. Apple gives us sales reports that are not linked to your identity.</p>
+<p>TallyBin Plus and Pro subscriptions are bought, billed and managed by Apple through the App Store. Apple processes the payment; we never receive your name, Apple ID, email address or payment details.</p>
+<p>To know whether you are subscribed, and whether you can still take a free trial, the app asks Apple’s StoreKit on your device. It remembers the answer (the product and its expiry date) in a small file on the device. That file is not included in TallyBin backup files. Apple gives us sales reports that are not linked to your identity.</p>
 <p>Apple’s handling of your purchase is covered by <a href="https://www.apple.com/legal/privacy/">Apple’s Privacy Policy</a>.</p>
 
 <h2>6. If you contact us</h2>
-<p>If you email us for support, we receive whatever you choose to send, including your email address. We use it only to reply to you and keep it only as long as we need to for that purpose. Please do not send us a backup file unless we ask: it contains your whole inventory.</p>
+<p>If you email us for support, we receive whatever you choose to send, including your email address. We use it only to reply to you and to fix the problem you describe, and keep it only as long as we need to for that purpose. Our email is hosted by Google, which stores these messages for us. Please do not send us a backup file unless we ask: it contains your whole inventory.</p>
+<p>If you ask to test TallyBin, we use what you put in your request to choose testers and contact you about the test. That includes your name, email address, phone number, business, how you keep stock, why you want to test and whether you plan to buy TallyBin. If you are accepted, we also keep notes on your feedback in a private list, and use your email address to send you testing instructions and the thank-you we promised. If you are not, we delete your request once we have finished choosing testers. Ask us at any time and we will delete what we have.</p>
+<p>We do not sell any of this or use it for advertising. Apart from our email host, we share it only if the law requires it, or with a new owner if our business is sold or merged, in which case this policy continues to apply to it.</p>
 
 <h2>7. Children</h2>
-<p>TallyBin is a business tool and is not directed at children under 13. It collects no personal information from anyone.</p>
+<p>TallyBin is a business tool and is not directed at children under 13. The app collects no personal information from anyone, and we do not knowingly collect any from children.</p>
 
 <h2>8. Your choices and rights</h2>
-<p>Because we hold no data about you, there is nothing for us to access, correct, export or delete on your behalf. You are in full control on your device:</p>
+<p>We hold nothing you enter in TallyBin, so we cannot access, correct, export or delete it for you. You are in full control on your device:</p>
 <ul>
   <li>To export your data, use CSV export or create a backup in the app.</li>
-  <li>To delete your data, delete it in the app or delete the app. Deleting the app removes everything it stored on that device. Copies you have shared elsewhere, and device backups, must be deleted where they are kept.</li>
+  <li>To delete an item and its history for good, archive it, then choose to delete it forever. Suppliers and users you remove are hidden, but their names stay in your records. To remove everything TallyBin stored on that device, delete the app. Copies you have shared elsewhere, and device backups, must be deleted where they are kept.</li>
 </ul>
-<p>Depending on where you live, you may have rights under laws such as the GDPR or California privacy law. You are welcome to contact us about them at any time.</p>
+<p>Depending on where you live, you may have rights under laws such as the GDPR or California privacy law. To use them for anything we do hold, such as emails you sent us, contact us at any time.</p>
 
-<h2>9. Changes to this policy</h2>
+<h2>9. This website</h2>
+<p>This website sets no cookies, has no analytics and loads nothing from other companies. It is hosted on GitHub Pages. Like any web host, GitHub receives your IP address when you open a page, and may log it for security, under its own privacy statement. We do not receive those logs.</p>
+
+<h2>10. Changes to this policy</h2>
 <p>If a future version of TallyBin changes what is described here, we will update this page and its effective date before that version is released. If we ever begin collecting data, we will say so here and in the app’s App Store privacy details first.</p>
 
-<h2>10. Contact</h2>
-<p>[[Strickland Digital Studios LLC — confirm legal name]]<br>
-Email: [[CONTACT EMAIL]]</p>
+<h2>11. Contact</h2>
+<p>Strickland Digital Studios<br>
+Email: <a href="mailto:support@stricklanddigitalstudios.com">support@stricklanddigitalstudios.com</a></p>
+</article>
 </main>
-<footer>
-  <p>© 2026 [[Strickland Digital Studios LLC — confirm legal name]] · <a href="privacy.html">Privacy</a> · <a href="terms.html">Terms</a> · <a href="support.html">Support</a></p>
+<!-- footer:start (tools/build.py) -->
+<footer class="site-footer">
+  <div class="wrap">
+    <div class="footer-brand">
+      <a class="brand" href="index.html"><svg viewBox="0 0 64 64" aria-hidden="true" focusable="false"><rect width="64" height="64" rx="14" fill="#1F6F5C"/><path d="M17.28 19.13V44.75M26.25 19.13V44.75M35.19 19.13V44.75M44.13 19.13V44.75M12.81 43.56 48.63 20.44" fill="none" stroke="#fff" stroke-width="4.8" stroke-linecap="round"/></svg>TallyBin</a>
+      <p>Offline-first inventory for iPhone and iPad. No account, no server, nothing sent anywhere. Coming soon to the App Store.</p>
+    </div>
+    <div class="footer-cols">
+      <div>
+        <h2>TallyBin</h2>
+        <ul>
+          <li><a href="index.html">Home</a></li>
+          <li><a href="features.html">Features</a></li>
+          <li><a href="pricing.html">Pricing</a></li>
+          <li><a href="press.html">Press kit</a></li>
+          <li><a href="beta.html">Help test TallyBin</a></li>
+        </ul>
+      </div>
+      <div>
+        <h2>Help and legal</h2>
+        <ul>
+          <li><a href="support.html">Support</a></li>
+          <li><a href="privacy.html">Privacy Policy</a></li>
+          <li><a href="terms.html">Terms of Use</a></li>
+        </ul>
+      </div>
+    </div>
+    <div class="footer-legal">
+      <p>A Strickland Digital Studios app.</p>
+      <p>© 2026 Strickland Digital Studios. Apple, iPhone and iPad are trademarks of Apple Inc. This site sets no cookies and loads nothing from anyone else.</p>
+    </div>
+  </div>
 </footer>
+<!-- footer:end -->
 </body>
 </html>

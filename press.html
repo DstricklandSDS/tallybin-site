@@ -1,0 +1,357 @@
+<!doctype html>
+<html lang="en">
+<head>
+<title>Press kit — TallyBin</title>
+<meta name="description" content="TallyBin press kit: a short description, fact sheet, app icon, logos, screenshots and press contact.">
+<!-- head:start (tools/build.py) -->
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="color-scheme" content="light dark">
+<meta name="theme-color" content="#14453A">
+<link rel="icon" href="assets/brand/favicon.svg" type="image/svg+xml">
+<link rel="icon" href="assets/brand/favicon-32.png" sizes="32x32" type="image/png">
+<link rel="apple-touch-icon" href="assets/brand/apple-touch-icon.png">
+<link rel="preload" href="assets/fonts/inter-var-latin.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="stylesheet" href="style.css">
+<meta property="og:type" content="website">
+<meta property="og:site_name" content="TallyBin">
+<meta property="og:title" content="Press kit — TallyBin">
+<meta property="og:description" content="TallyBin press kit: a short description, fact sheet, app icon, logos, screenshots and press contact.">
+<meta property="og:url" content="https://dstricklandsds.github.io/tallybin-site/press.html">
+<meta property="og:image" content="https://dstricklandsds.github.io/tallybin-site/assets/brand/og-image.jpg">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta property="og:image:alt" content="TallyBin: Know what’s on the shelf. Keep it on your device. Coming soon to the App Store.">
+<meta name="twitter:card" content="summary_large_image">
+<script>document.documentElement.classList.add("js")</script>
+<script src="site.js" defer></script>
+<!-- head:end -->
+<style>
+  /* Press kit only. Uses the tokens in style.css. */
+  .press-intro { display: grid; gap: 2rem; align-items: start; }
+  @media (min-width: 56rem) { .press-intro { grid-template-columns: 1.25fr 1fr; gap: 3rem; } }
+  .press-intro > * { min-width: 0; }
+  .press-intro .lede { color: var(--ink); max-width: none; }
+  .press-intro .summary a, #contact ~ p a { overflow-wrap: anywhere; }
+  .facts { margin: 0; }
+  .facts h2 { font-size: 1.15rem; margin-bottom: .75rem; }
+  .facts dl { margin: 0; display: grid; gap: 0; }
+  .facts dt { font-size: .78rem; font-weight: 700; letter-spacing: .08em; text-transform: uppercase; color: var(--muted); padding-top: .8rem; }
+  .facts dd { margin: .2rem 0 0; padding-bottom: .8rem; border-bottom: 1px solid var(--line); }
+  .facts dd:last-child { border-bottom: 0; padding-bottom: 0; }
+  .facts dd ul { margin: .2rem 0 0; padding-left: 1.1rem; }
+  .facts dd li { margin-bottom: .2rem; }
+  .kit { display: grid; gap: .75rem; grid-template-columns: repeat(2, minmax(0, 1fr)); }
+  @media (min-width: 40rem) { .kit { gap: 1rem; grid-template-columns: repeat(auto-fill, minmax(14rem, 1fr)); } }
+  .kit .card { display: flex; flex-direction: column; gap: .75rem; padding: 1rem; }
+  .kit .preview { display: grid; place-items: center; aspect-ratio: 4 / 3; border-radius: 10px; background: var(--bg-alt); border: 1px solid var(--line); overflow: hidden; }
+  .kit .preview.on-light { background: #FFFFFF; }
+  .kit .preview.on-dark { background: #14453A; border-color: #14453A; }
+  .kit .preview img { display: block; max-width: 70%; max-height: 70%; width: auto; height: auto; }
+  .kit .preview.wide img { max-width: 80%; }
+  .kit .preview.shot { display: block; aspect-ratio: auto; padding: .75rem; }
+  .kit .preview.shot img { width: 100%; height: clamp(12rem, 40vw, 16rem); max-width: none; max-height: none; object-fit: contain; }
+  .kit .preview.shot.tablet img { height: clamp(6rem, 22vw, 11rem); }
+  .kit h3 { font-size: 1rem; margin: 0; }
+  .kit p { margin: 0; font-size: .9rem; color: var(--muted); }
+  .kit .dl { margin-top: auto; display: flex; flex-wrap: wrap; gap: .35rem 1rem; font-size: .9rem; font-weight: 600; }
+  .kit-head { margin: 2.5rem 0 1rem; font-size: 1.2rem; }
+  .kit-head:first-child { margin-top: 0; }
+  .story { max-width: 44rem; }
+  .story blockquote { margin: 1.5rem 0; padding: 1rem 1.25rem; border-left: 4px solid var(--green); background: var(--brand-soft); border-radius: 0 12px 12px 0; font-size: 1.1rem; }
+  .story blockquote p:last-child { margin-bottom: 0; }
+  @media (prefers-color-scheme: dark) { .story blockquote { border-left-color: var(--mint); } }
+  .company-logo { display: block; width: 100%; max-width: 22rem; height: auto; margin-top: 1.5rem; border-radius: 12px; }
+  .placeholder { color: var(--accent-ink); }
+</style>
+</head>
+<body>
+<!-- header:start (tools/build.py) -->
+<a class="skip" href="#main">Skip to content</a>
+<header class="site-header">
+  <div class="wrap">
+    <a class="brand" href="index.html" aria-label="TallyBin home"><svg viewBox="0 0 64 64" aria-hidden="true" focusable="false"><rect width="64" height="64" rx="14" fill="#1F6F5C"/><path d="M17.28 19.13V44.75M26.25 19.13V44.75M35.19 19.13V44.75M44.13 19.13V44.75M12.81 43.56 48.63 20.44" fill="none" stroke="#fff" stroke-width="4.8" stroke-linecap="round"/></svg><span class="brand-text">TallyBin</span></a>
+    <nav class="site-nav" aria-label="Main">
+      <a href="features.html">Features</a>
+      <a href="pricing.html">Pricing</a>
+      <a href="privacy.html">Privacy</a>
+      <a href="support.html">Support</a>
+    </nav>
+  </div>
+</header>
+<!-- header:end -->
+<main id="main">
+<section class="page-hero" aria-labelledby="page-title">
+  <div class="wrap">
+    <p class="eyebrow">Press</p>
+    <h1 id="page-title">TallyBin press kit</h1>
+    <p class="lede">A short description, the facts, logos, screenshots and who to ask. Everything here is free to use in coverage of TallyBin.</p>
+  </div>
+</section>
+
+<section class="section" aria-labelledby="about">
+  <div class="wrap press-intro">
+    <div>
+      <p class="eyebrow" id="about">About TallyBin</p>
+      <p class="lede">TallyBin is offline-first inventory for iPhone and iPad, built for small businesses and shared stockrooms: a trades van, a workshop, a café back room, a club equipment closet. Scan a barcode to find an item and adjust its stock, give every change a reason, get one daily alert for everything running low, and run blind counts that show the differences. Pro adds team users on a shared device, each with a PIN, so every change says who made it. There is no account to create and no server: items, photos, history and users stay on the device, and the app works with no connection at all.</p>
+      <div class="summary">
+        <p><strong>Press contact: <a href="mailto:support@stricklanddigitalstudios.com">support@stricklanddigitalstudios.com</a></strong></p>
+        <p>For interviews, questions, or full-resolution App Store screenshots (iPhone 1320 × 2868, iPad 2752 × 2064).</p>
+      </div>
+    </div>
+    <div class="card facts" aria-labelledby="facts-title">
+      <h2 id="facts-title">Fact sheet</h2>
+      <dl>
+        <dt>App</dt>
+        <dd>TallyBin</dd>
+        <dt>Platforms</dt>
+        <dd>iPhone and iPad</dd>
+        <dt>Launch</dt>
+        <dd>Coming soon to the App Store</dd>
+        <dt>Price</dt>
+        <dd>
+          Free to download. Prices in US dollars; they vary by country.
+          <ul>
+            <li><strong>Free:</strong> up to 10 items, for one person</li>
+            <li><strong>TallyBin Plus:</strong> $7.99/month or $59.99/year. Unlimited items and CSV import, for one person</li>
+            <li><strong>TallyBin Pro:</strong> $10.99/month or $84.99/year. Everything in Plus, plus team users with PINs, and suppliers</li>
+          </ul>
+          Plus and Pro each start with a 2-week free trial through Apple for new subscribers.
+        </dd>
+        <dt>Privacy</dt>
+        <dd>No account, no server. App Store privacy label: “Data Not Collected.”</dd>
+        <dt>Made by</dt>
+        <dd>Strickland Digital Studios</dd>
+        <dt>Website</dt>
+        <dd><a href="index.html">TallyBin home</a> · <a href="features.html">Features</a> · <a href="pricing.html">Pricing</a></dd>
+      </dl>
+    </div>
+  </div>
+</section>
+
+<section class="section section-alt" aria-labelledby="logos">
+  <div class="wrap">
+    <div class="section-head">
+      <p class="eyebrow">Brand</p>
+      <h2 id="logos">App icon and logos</h2>
+      <p class="muted">The mark is four tally strokes crossed by a fifth: a count of five. Please don’t recolor, rotate or stretch it, or add effects to it. Keep clear space of a quarter of the tile’s width around it. SVG files scale to any size and need no fonts.</p>
+    </div>
+
+    <h3 class="kit-head">App icon</h3>
+    <div class="kit">
+      <div class="card">
+        <div class="preview on-light"><img src="assets/brand/favicon-512.png" alt="The TallyBin app icon: a white tally mark on a green rounded tile." width="512" height="512" loading="lazy"></div>
+        <h3>App icon</h3>
+        <p>White tally on TallyBin green. PNG 512 × 512, or SVG.</p>
+        <p class="dl"><a href="assets/brand/favicon-512.png" download="tallybin-app-icon-512.png">PNG</a><a href="assets/brand/tallybin-mark.svg" download>SVG</a></p>
+      </div>
+      <div class="card">
+        <div class="preview on-light"><img src="assets/brand/tallybin-mark-launch.svg" alt="The TallyBin tile in the darker launch green." width="64" height="64" loading="lazy"></div>
+        <h3>Icon, launch green</h3>
+        <p>For green or busy backgrounds. SVG.</p>
+        <p class="dl"><a href="assets/brand/tallybin-mark-launch.svg" download>SVG</a></p>
+      </div>
+    </div>
+
+    <h3 class="kit-head">Tally mark</h3>
+    <div class="kit">
+      <div class="card">
+        <div class="preview on-light"><img src="assets/brand/tallybin-mark-green.svg" alt="The tally mark in TallyBin green." width="64" height="64" loading="lazy"></div>
+        <h3>Mark, green</h3>
+        <p>For light backgrounds. SVG.</p>
+        <p class="dl"><a href="assets/brand/tallybin-mark-green.svg" download>SVG</a></p>
+      </div>
+      <div class="card">
+        <div class="preview on-light"><img src="assets/brand/tallybin-mark-dark.svg" alt="The tally mark in launch green." width="64" height="64" loading="lazy"></div>
+        <h3>Mark, one color</h3>
+        <p>Launch green, for one-color print. SVG.</p>
+        <p class="dl"><a href="assets/brand/tallybin-mark-dark.svg" download>SVG</a></p>
+      </div>
+      <div class="card">
+        <div class="preview on-dark"><img src="assets/brand/tallybin-mark-white.svg" alt="The tally mark in white, shown on green." width="64" height="64" loading="lazy"></div>
+        <h3>Mark, white</h3>
+        <p>For green, dark backgrounds or photos. SVG.</p>
+        <p class="dl"><a href="assets/brand/tallybin-mark-white.svg" download>SVG</a></p>
+      </div>
+    </div>
+
+    <h3 class="kit-head">Wordmark</h3>
+    <div class="kit">
+      <div class="card">
+        <div class="preview on-light wide"><img src="assets/brand/tallybin-wordmark.svg" alt="The TallyBin wordmark: the green tile and the name in launch green." width="229" height="64" loading="lazy"></div>
+        <h3>Wordmark</h3>
+        <p>For light backgrounds. SVG.</p>
+        <p class="dl"><a href="assets/brand/tallybin-wordmark.svg" download>SVG</a></p>
+      </div>
+      <div class="card">
+        <div class="preview on-dark wide"><img src="assets/brand/tallybin-wordmark-reverse.svg" alt="The TallyBin wordmark with white text, shown on green." width="229" height="64" loading="lazy"></div>
+        <h3>Wordmark, reverse</h3>
+        <p>Green tile, white name. For dark backgrounds. SVG.</p>
+        <p class="dl"><a href="assets/brand/tallybin-wordmark-reverse.svg" download>SVG</a></p>
+      </div>
+      <div class="card">
+        <div class="preview on-dark wide"><img src="assets/brand/tallybin-wordmark-white.svg" alt="The TallyBin wordmark all in white, shown on green." width="229" height="64" loading="lazy"></div>
+        <h3>Wordmark, white</h3>
+        <p>For green backgrounds or photos. SVG.</p>
+        <p class="dl"><a href="assets/brand/tallybin-wordmark-white.svg" download>SVG</a></p>
+      </div>
+      <div class="card">
+        <div class="preview on-light wide"><img src="assets/brand/tallybin-wordmark-dark.svg" alt="The TallyBin wordmark all in launch green." width="229" height="64" loading="lazy"></div>
+        <h3>Wordmark, one color</h3>
+        <p>Launch green, for one-color print. SVG.</p>
+        <p class="dl"><a href="assets/brand/tallybin-wordmark-dark.svg" download>SVG</a></p>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section class="section" aria-labelledby="screenshots">
+  <div class="wrap">
+    <div class="section-head">
+      <p class="eyebrow">Media</p>
+      <h2 id="screenshots">Screenshots and loops</h2>
+      <p class="muted">Captured from the app with a made-up trades stockroom, so no real people or businesses appear. Web-sized: iPhone 660 × 1434, iPad 1376 × 1032. Features marked Pro need TallyBin Pro.</p>
+    </div>
+
+    <h3 class="kit-head">iPhone</h3>
+    <div class="kit">
+      <div class="card">
+        <div class="preview shot"><img src="assets/media/alert-lockscreen.webp" alt="A lock-screen notification from TallyBin: 8 items are running low." width="660" height="1434" loading="lazy"></div>
+        <h3>Daily low-stock alert</h3>
+        <p>One notification sums up everything running low.</p>
+        <p class="dl"><a href="assets/media/alert-lockscreen.webp" download>WebP</a></p>
+      </div>
+      <div class="card">
+        <div class="preview shot"><img src="assets/media/low-stock-list.webp" alt="The item list filtered to low stock, in dark appearance." width="660" height="1434" loading="lazy"></div>
+        <h3>Low stock list</h3>
+        <p>The list the alert opens, filtered to what needs ordering.</p>
+        <p class="dl"><a href="assets/media/low-stock-list.webp" download>WebP</a></p>
+      </div>
+      <div class="card">
+        <div class="preview shot"><img src="assets/media/adjust-history.webp" alt="An item’s detail screen with its stock history and reasons." width="660" height="1434" loading="lazy"></div>
+        <h3>Item history</h3>
+        <p>Every change records what, when and why.</p>
+        <p class="dl"><a href="assets/media/adjust-history.webp" download>WebP</a></p>
+      </div>
+      <div class="card">
+        <div class="preview shot"><img src="assets/media/count-variances.webp" alt="A finished spot check of one van, showing three variances." width="660" height="1434" loading="lazy"></div>
+        <h3>Count with variances</h3>
+        <p>A blind spot check of one van and the differences it found.</p>
+        <p class="dl"><a href="assets/media/count-variances.webp" download>WebP</a></p>
+      </div>
+      <div class="card">
+        <div class="preview shot"><img src="assets/media/supplier-detail.webp" alt="A supplier’s page with contact details and the items bought from them." width="660" height="1434" loading="lazy"></div>
+        <h3>Supplier <span class="tier tier-pro">Pro</span></h3>
+        <p>A supplier, their contact details and what you buy from them.</p>
+        <p class="dl"><a href="assets/media/supplier-detail.webp" download>WebP</a></p>
+      </div>
+      <div class="card">
+        <div class="preview shot"><img src="assets/media/backup-share.webp" alt="The share sheet open with a TallyBin backup file, in dark appearance." width="660" height="1434" loading="lazy"></div>
+        <h3>Backup</h3>
+        <p>One backup file, kept wherever you choose.</p>
+        <p class="dl"><a href="assets/media/backup-share.webp" download>WebP</a></p>
+      </div>
+      <div class="card">
+        <div class="preview shot"><img src="assets/media/privacy-help.webp" alt="TallyBin’s in-app help page about where your data lives." width="660" height="1434" loading="lazy"></div>
+        <h3>Where your data lives</h3>
+        <p>The app’s own help on keeping data on the device.</p>
+        <p class="dl"><a href="assets/media/privacy-help.webp" download>WebP</a></p>
+      </div>
+      <div class="card">
+        <div class="preview shot"><img src="assets/media/hero-loop.webp" alt="The TallyBin item list on iPhone." width="660" height="1434" loading="lazy"></div>
+        <h3>Adjusting stock (loop)</h3>
+        <p>Removing three of an item with a reason. Video, no sound, and its still.</p>
+        <p class="dl"><a href="assets/media/hero-loop.mp4" download>MP4 (1 MB)</a><a href="assets/media/hero-loop.webp" download>Still (WebP)</a></p>
+      </div>
+    </div>
+
+    <h3 class="kit-head">iPad</h3>
+    <div class="kit">
+      <div class="card">
+        <div class="preview shot tablet"><img src="assets/media/reports-ipad.webp" alt="The Reports screen on iPad with six report cards." width="1376" height="1032" loading="lazy"></div>
+        <h3>Reports</h3>
+        <p>Six reports, each exportable as CSV.</p>
+        <p class="dl"><a href="assets/media/reports-ipad.webp" download>WebP</a></p>
+      </div>
+      <div class="card">
+        <div class="preview shot tablet"><img src="assets/media/count-loop.webp" alt="A blind count of one van on iPad, with the expected figure hidden." width="1376" height="1032" loading="lazy"></div>
+        <h3>Blind count (loop)</h3>
+        <p>Counting a van on iPad. Video, no sound, and its still.</p>
+        <p class="dl"><a href="assets/media/count-loop.mp4" download>MP4 (0.4 MB)</a><a href="assets/media/count-loop.webp" download>Still (WebP)</a></p>
+      </div>
+      <div class="card">
+        <div class="preview shot tablet"><img src="assets/media/team-pin-loop.webp" alt="The sign-in screen on iPad with three people to choose from." width="1376" height="1032" loading="lazy"></div>
+        <h3>Team sign-in (loop) <span class="tier tier-pro">Pro</span></h3>
+        <p>Three people share one iPad, each with a PIN. Video, no sound, and its still.</p>
+        <p class="dl"><a href="assets/media/team-pin-loop.mp4" download>MP4 (1.7 MB)</a><a href="assets/media/team-pin-loop.webp" download>Still (WebP)</a></p>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section class="section section-alt" aria-labelledby="story">
+  <div class="wrap story">
+    <p class="eyebrow">Founder story</p>
+    <h2 id="story">Why TallyBin exists</h2>
+    <p>Your inventory system should fit the way you work. Too often, it’s the other way around.</p>
+    <p>I graduated with a specialization in ERP software, the big systems companies use to run their inventory and operations. I’ve seen businesses give up a process that worked well because their software couldn’t handle it. Changing the software is sometimes possible, but it can be expensive, and most small businesses don’t have money to keep spending on the system that counts their stock.</p>
+    <p>So I built TallyBin: a high-quality inventory app at a price a small business can afford. It’s made with small businesses in mind, but if you have things to keep track of, it’s for you too.</p>
+    <p>Your data belongs to you. With TallyBin, it stays on your own iPhone or iPad, not on a server that someone else controls. That also means you can keep working wherever you are: at a remote job, in a spot with no Wi-Fi, or when the internet goes down.</p>
+    <blockquote>
+      <p>“Your inventory is your business. You should have total control and ownership of your own data.”</p>
+      <p class="small muted">— Dylan Strickland, Head of Operations, Strickland Digital Studios</p>
+    </blockquote>
+    <picture>
+      <source srcset="assets/brand/sds-logo-horizontal-dark.png" media="(prefers-color-scheme: dark)">
+      <img class="company-logo" src="assets/brand/sds-logo-horizontal.png" alt="The Strickland Digital Studios logo: a round seal with a large S, beside the company name." width="960" height="300" loading="lazy">
+    </picture>
+  </div>
+</section>
+
+<section class="section" aria-labelledby="contact">
+  <div class="wrap">
+    <div class="section-head">
+      <p class="eyebrow">Contact</p>
+      <h2 id="contact">Press contact</h2>
+      <p>Email <a href="mailto:support@stricklanddigitalstudios.com">support@stricklanddigitalstudios.com</a> with “Press” in the subject line. We can answer questions about the app, arrange an interview, or send full-resolution screenshots.</p>
+      <p class="muted small">Apple, iPhone, iPad and App Store are trademarks of Apple Inc.</p>
+    </div>
+  </div>
+</section>
+</main>
+<!-- footer:start (tools/build.py) -->
+<footer class="site-footer">
+  <div class="wrap">
+    <div class="footer-brand">
+      <a class="brand" href="index.html"><svg viewBox="0 0 64 64" aria-hidden="true" focusable="false"><rect width="64" height="64" rx="14" fill="#1F6F5C"/><path d="M17.28 19.13V44.75M26.25 19.13V44.75M35.19 19.13V44.75M44.13 19.13V44.75M12.81 43.56 48.63 20.44" fill="none" stroke="#fff" stroke-width="4.8" stroke-linecap="round"/></svg>TallyBin</a>
+      <p>Offline-first inventory for iPhone and iPad. No account, no server, nothing sent anywhere. Coming soon to the App Store.</p>
+    </div>
+    <div class="footer-cols">
+      <div>
+        <h2>TallyBin</h2>
+        <ul>
+          <li><a href="index.html">Home</a></li>
+          <li><a href="features.html">Features</a></li>
+          <li><a href="pricing.html">Pricing</a></li>
+          <li><a href="press.html">Press kit</a></li>
+          <li><a href="beta.html">Help test TallyBin</a></li>
+        </ul>
+      </div>
+      <div>
+        <h2>Help and legal</h2>
+        <ul>
+          <li><a href="support.html">Support</a></li>
+          <li><a href="privacy.html">Privacy Policy</a></li>
+          <li><a href="terms.html">Terms of Use</a></li>
+        </ul>
+      </div>
+    </div>
+    <div class="footer-legal">
+      <p>A Strickland Digital Studios app.</p>
+      <p>© 2026 Strickland Digital Studios. Apple, iPhone and iPad are trademarks of Apple Inc. This site sets no cookies and loads nothing from anyone else.</p>
+    </div>
+  </div>
+</footer>
+<!-- footer:end -->
+</body>
+</html>
