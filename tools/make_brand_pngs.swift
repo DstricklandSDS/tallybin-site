@@ -8,7 +8,7 @@ import UniformTypeIdentifiers
 
 func hex(_ s: String, _ a: CGFloat = 1) -> CGColor {
     let v = Int(s.dropFirst(), radix: 16)!
-    return CGColor(red: CGFloat((v >> 16) & 255) / 255, green: CGFloat((v >> 8) & 255) / 255, blue: CGFloat(v & 255) / 255, alpha: a)
+    return CGColor(srgbRed: CGFloat((v >> 16) & 255) / 255, green: CGFloat((v >> 8) & 255) / 255, blue: CGFloat(v & 255) / 255, alpha: a)
 }
 let green = hex("#1F6F5C"), launch = hex("#14453A"), white = hex("#FFFFFF"), amber = hex("#F5A524"), ink = hex("#14201C"), mint = hex("#CDEBE0")
 
@@ -24,13 +24,20 @@ func save(_ c: CGContext, _ path: String) {
     CGImageDestinationAddImage(dest, img, nil); CGImageDestinationFinalize(dest)
     print(path)
 }
-// The mark on a 64-unit grid (same geometry as tools/make_brand_svgs.py).
+// The mark on its 100-unit grid (same geometry as tools/make_brand_svgs.py).
 func drawGlyph(_ c: CGContext, x: CGFloat, y: CGFloat, size: CGFloat, color: CGColor) {
-    let s = size / 64
+    let s = size / 100
     c.saveGState(); c.translateBy(x: x, y: y); c.scaleBy(x: s, y: s)
-    c.setStrokeColor(color); c.setLineWidth(4.8); c.setLineCap(.round)
-    for vx in [17.28, 26.25, 35.19, 44.13] as [CGFloat] { c.move(to: CGPoint(x: vx, y: 19.13)); c.addLine(to: CGPoint(x: vx, y: 44.75)) }
-    c.move(to: CGPoint(x: 12.81, y: 43.56)); c.addLine(to: CGPoint(x: 48.63, y: 20.44)); c.strokePath()
+    c.setFillColor(color); c.setStrokeColor(color); c.setLineWidth(4.6); c.setLineCap(.round)
+    c.addPath(CGPath(roundedRect: CGRect(x: 10, y: 20, width: 80, height: 10), cornerWidth: 4, cornerHeight: 4, transform: nil)); c.fillPath()
+    let bin = CGMutablePath()
+    bin.move(to: CGPoint(x: 15, y: 32.5)); bin.addLine(to: CGPoint(x: 85, y: 32.5)); bin.addLine(to: CGPoint(x: 81, y: 74.5))
+    bin.addQuadCurve(to: CGPoint(x: 74.5, y: 80.5), control: CGPoint(x: 80.5, y: 80.5)); bin.addLine(to: CGPoint(x: 25.5, y: 80.5))
+    bin.addQuadCurve(to: CGPoint(x: 19, y: 74.5), control: CGPoint(x: 19.5, y: 80.5)); bin.closeSubpath()
+    bin.addPath(CGPath(roundedRect: CGRect(x: 26, y: 38, width: 48, height: 35), cornerWidth: 5, cornerHeight: 5, transform: nil))
+    c.addPath(bin); c.fillPath(using: .evenOdd)
+    for vx in [38, 46, 54, 62] as [CGFloat] { c.move(to: CGPoint(x: vx, y: 43.5)); c.addLine(to: CGPoint(x: vx, y: 67.5)) }
+    c.move(to: CGPoint(x: 33.5, y: 63.5)); c.addLine(to: CGPoint(x: 66.5, y: 47.5)); c.strokePath()
     c.restoreGState()
 }
 func drawTile(_ c: CGContext, x: CGFloat, y: CGFloat, size: CGFloat, fill: CGColor, radius: CGFloat? = nil) {
@@ -70,12 +77,14 @@ let W = 1200, H = 630
 let c = context(W, H)
 let grad = CGGradient(colorsSpace: CGColorSpace(name: CGColorSpace.sRGB)!, colors: [launch, green] as CFArray, locations: [0, 1])!
 c.drawLinearGradient(grad, start: CGPoint(x: 0, y: 0), end: CGPoint(x: 1200, y: 630), options: [])
-// Faint tally pattern on the right.
+// Faint bin pattern on the right.
 for row in 0..<4 { for col in 0..<4 {
-    drawGlyph(c, x: 760 + CGFloat(col) * 120 - CGFloat(row % 2) * 60, y: 20 + CGFloat(row) * 150, size: 150, color: hex("#FFFFFF", 0.07))
+    drawGlyph(c, x: 840 + CGFloat(col) * 120 - CGFloat(row % 2) * 60, y: 43 + CGFloat(row) * 150, size: 104, color: hex("#FFFFFF", 0.07))
 } }
 c.setShadow(offset: CGSize(width: 0, height: 12), blur: 30, color: hex("#000000", 0.35))
+c.beginTransparencyLayer(auxiliaryInfo: nil)  // one shadow for the whole tile
 drawTile(c, x: 80, y: 92, size: 132, fill: green)
+c.endTransparencyLayer()
 c.setShadow(offset: .zero, blur: 0, color: nil)
 _ = text(c, "TallyBin", x: 240, baseline: 192, font: inter(96, 800), color: white, tracking: -2)
 _ = text(c, "Know what’s on the shelf.", x: 80, baseline: 320, font: inter(56, 700), color: white, tracking: -1)

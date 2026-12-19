@@ -11,12 +11,13 @@ from fontTools.pens.svgPathPen import SVGPathPen
 from fontTools.pens.transformPen import TransformPen
 
 GREEN, LAUNCH, WHITE = "#1F6F5C", "#14453A", "#FFFFFF"
-# Geometry traced from the app icon (1024 px) and scaled to a 64-unit grid.
-STROKES = "M17.28 19.13V44.75M26.25 19.13V44.75M35.19 19.13V44.75M44.13 19.13V44.75M12.81 43.56 48.63 20.44"
-SW = 4.8
+# The app icon's geometry on its 100-unit grid, scaled to 64 by glyph().
+SOLID = "M14 20H86Q90 20 90 24V26Q90 30 86 30H14Q10 30 10 26V24Q10 20 14 20ZM15 32.5H85L81 74.5Q80.5 80.5 74.5 80.5H25.5Q19.5 80.5 19 74.5ZM31 38H69Q74 38 74 43V68Q74 73 69 73H31Q26 73 26 68V43Q26 38 31 38Z"
+TALLY = "M38 43.5V67.5M46 43.5V67.5M54 43.5V67.5M62 43.5V67.5M33.5 63.5L66.5 47.5"
 
 def glyph(color):
-    return f'<path d="{STROKES}" fill="none" stroke="{color}" stroke-width="{SW}" stroke-linecap="round"/>'
+    return (f'<g transform="scale(.64)"><path d="{SOLID}" fill="{color}" fill-rule="evenodd"/>'
+            f'<path d="{TALLY}" fill="none" stroke="{color}" stroke-width="4.6" stroke-linecap="round"/></g>')
 
 def tile(fill, ink, r=14):
     return f'<rect width="64" height="64" rx="{r}" fill="{fill}"/>' + glyph(ink)

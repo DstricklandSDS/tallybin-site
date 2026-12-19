@@ -10,8 +10,7 @@
       var done = function () { if (img.naturalWidth) img.classList.add("is-ready"); else img.remove(); };
       if (img.complete) done(); else { img.addEventListener("load", done); img.addEventListener("error", function () { img.remove(); }); }
     });
-    var video = fig.querySelector("video.real");
-    if (!video) return;
+    fig.querySelectorAll("video.real").forEach(function (video) {
     if (reduce) { video.remove(); return; } // the poster still (img.real-poster) shows instead
     var label = fig.getAttribute("data-label") || "animation";
     video.addEventListener("loadeddata", function () {
@@ -28,12 +27,42 @@
       };
       b.addEventListener("click", function () { if (video.paused) video.play(); else video.pause(); setState(); });
       setState();
-      fig.querySelector(".device").appendChild(b);
+      video.closest(".device").appendChild(b);
+      document.addEventListener("viewchange", setState);
     });
     // If every <source> fails, drop the element so the placeholder remains.
     var sources = video.querySelectorAll("source"), failed = 0;
     sources.forEach(function (s) { s.addEventListener("error", function () { if (++failed === sources.length) video.remove(); }); });
+    });
   });
+
+  /* iPhone or iPad: one choice changes every demo on the page. Nothing is saved. */
+  var root = document.documentElement;
+  var groups = document.querySelectorAll(".views");
+  if (groups.length) {
+    var small = window.matchMedia("(max-width: 46rem)");
+    var mark = function () {
+      var view = root.dataset.view || (small.matches ? "iphone" : "ipad");
+      groups.forEach(function (group) {
+        group.querySelectorAll("button").forEach(function (b) { b.setAttribute("aria-pressed", String(b.dataset.view === view)); });
+      });
+      document.dispatchEvent(new Event("viewchange"));
+    };
+    groups.forEach(function (group) {
+      group.hidden = false;
+      group.addEventListener("click", function (event) {
+        var button = event.target.closest("button");
+        if (!button) return;
+        // Demos above this one can change height, so keep the switch where it was.
+        var before = group.getBoundingClientRect().top;
+        root.dataset.view = button.dataset.view;
+        mark();
+        window.scrollBy({ top: group.getBoundingClientRect().top - before, behavior: "instant" });
+      });
+    });
+    small.addEventListener("change", mark);
+    mark();
+  }
 
   /* Pricing: monthly / yearly toggle. Without JS both prices show. */
   var plans = document.querySelector(".plans");

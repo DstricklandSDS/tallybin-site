@@ -10,23 +10,29 @@ Everything here lives in `assets/brand/` and `assets/fonts/`. The scripts in
 
 ## The mark
 
-Four tally strokes crossed by a slash: a count of five, the oldest way of
-keeping stock. Geometry is traced from the app icon
-(`ios/Runner/Assets.xcassets/AppIcon.appiconset`) onto a 64-unit grid:
-strokes at x = 17.28, 26.25, 35.19, 44.13 from y = 19.13 to 44.75; slash from
-(12.81, 43.56) to (48.63, 20.44); stroke width 4.8; round caps.
+A lidded stockroom bin whose label is a tally: four strokes crossed by a
+slash, the oldest way of keeping stock. Both halves of the name in one
+drawing. The owner chose it on December 18, 2026 (concept C2, “wide labelled
+bin”), replacing the bare tally.
+
+Drawn on a 100-unit grid: lid x 10 to 90, y 20 to 30, corners 4; bin 15 to 85
+at y 32.5, tapering to 19 and 81, base at 80.5, corners 6; label cut out at
+x 26 to 74, y 38 to 73, corners 5; strokes at x = 38, 46, 54, 62 from y = 43.5
+to 67.5; slash from (33.5, 63.5) to (66.5, 47.5); stroke width 4.6, round
+caps. The app draws the same numbers in `lib/widgets/app_logo.dart` and
+`tool/make-icon.swift`. In dark mode the app icon’s tile is `#0F3A31`.
 
 | File | Use |
 |---|---|
-| `tallybin-mark.svg` | Default. White tally on a TallyBin-green rounded tile. |
+| `tallybin-mark.svg` | Default. White bin on a TallyBin-green rounded tile. |
 | `tallybin-mark-launch.svg` | Same on launch green, for green or busy backgrounds. |
-| `tallybin-mark-white.svg` | Tally only, white. On green, photos or dark backgrounds. |
-| `tallybin-mark-dark.svg` | Tally only, launch green. One-colour print, light backgrounds. |
-| `tallybin-mark-green.svg` | Tally only, TallyBin green. |
+| `tallybin-mark-white.svg` | Bin only, white. On green, photos or dark backgrounds. |
+| `tallybin-mark-dark.svg` | Bin only, launch green. One-colour print, light backgrounds. |
+| `tallybin-mark-green.svg` | Bin only, TallyBin green. |
 | `tallybin-wordmark.svg` | Tile + “TallyBin” in launch green. Light backgrounds. |
 | `tallybin-wordmark-reverse.svg` | Tile + white “TallyBin”. Dark backgrounds. |
-| `tallybin-wordmark-white.svg` | White tally + white text. On green or photos. |
-| `tallybin-wordmark-dark.svg` | Launch-green tally + text. One colour. |
+| `tallybin-wordmark-white.svg` | White bin + white text. On green or photos. |
+| `tallybin-wordmark-dark.svg` | Launch-green bin + text. One colour. |
 | `favicon.svg`, `favicon-32.png`, `favicon-192.png`, `favicon-512.png` | Browser icons. |
 | `apple-touch-icon.png` | 180 × 180, square (iOS rounds it). |
 | `og-image.jpg` | 1200 × 630 social preview (`og:image`). |
@@ -35,11 +41,11 @@ The wordmark text is Inter Bold converted to outlines, so the SVGs need no
 font.
 
 **Clear space:** keep at least a quarter of the tile’s width clear on every
-side. **Minimum size:** 16 px for the tile (favicon), 24 px for the tally
+side. **Minimum size:** 16 px for the tile (favicon), 24 px for the bin
 alone, 96 px wide for the wordmark.
 
-**Don’t:** recolour the tally strokes individually, add a fifth vertical
-stroke, rotate or skew the mark, put the green tile on a green of similar
+**Don’t:** recolour the bin, label or strokes separately, add a fifth
+vertical stroke, fill in the label, rotate or skew the mark, put the green tile on a green of similar
 lightness without the launch-green version, or add effects (gradients,
 bevels, outlines) to the mark itself. A soft drop shadow behind the tile is
 fine on hero imagery.

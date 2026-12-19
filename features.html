@@ -32,7 +32,7 @@
 <a class="skip" href="#main">Skip to content</a>
 <header class="site-header">
   <div class="wrap">
-    <a class="brand" href="index.html" aria-label="TallyBin home"><svg viewBox="0 0 64 64" aria-hidden="true" focusable="false"><rect width="64" height="64" rx="14" fill="#1F6F5C"/><path d="M17.28 19.13V44.75M26.25 19.13V44.75M35.19 19.13V44.75M44.13 19.13V44.75M12.81 43.56 48.63 20.44" fill="none" stroke="#fff" stroke-width="4.8" stroke-linecap="round"/></svg><span class="brand-text">TallyBin</span></a>
+    <a class="brand" href="index.html" aria-label="TallyBin home"><svg viewBox="0 0 64 64" aria-hidden="true" focusable="false"><rect width="64" height="64" rx="14" fill="#1F6F5C"/><g transform="scale(.64)"><path d="M14 20H86Q90 20 90 24V26Q90 30 86 30H14Q10 30 10 26V24Q10 20 14 20ZM15 32.5H85L81 74.5Q80.5 80.5 74.5 80.5H25.5Q19.5 80.5 19 74.5ZM31 38H69Q74 38 74 43V68Q74 73 69 73H31Q26 73 26 68V43Q26 38 31 38Z" fill="#fff" fill-rule="evenodd"/><path d="M38 43.5V67.5M46 43.5V67.5M54 43.5V67.5M62 43.5V67.5M33.5 63.5L66.5 47.5" fill="none" stroke="#fff" stroke-width="4.6" stroke-linecap="round"/></g></svg><span class="brand-text">TallyBin</span></a>
     <nav class="site-nav" aria-label="Main">
       <a href="features.html" aria-current="page">Features</a>
       <a href="pricing.html">Pricing</a>
@@ -70,7 +70,8 @@
 <section class="feature" id="scanning" aria-labelledby="scanning-title">
   <div class="wrap">
     <figure class="media" data-label="new-item scanning animation">
-      <div class="device device-phone">
+      <div class="views" role="group" aria-label="Show the demo on" hidden><button type="button" data-view="iphone">iPhone</button><button type="button" data-view="ipad">iPad</button></div>
+      <div class="device device-phone on-iphone">
         <div class="screen">
           <div class="m m-scan" aria-hidden="true">
             <div class="m-viewfinder"><span class="m-corners"></span><span class="m-laser"></span></div>
@@ -85,6 +86,19 @@
           <video class="real" autoplay muted loop playsinline preload="none" poster="assets/media/scan-new-item-loop.webp" aria-label="Scanning an unknown barcode in TallyBin, then creating a new item with the barcode already filled in.">
             <source src="assets/media/scan-new-item-loop.mp4" type="video/mp4">
           </video>
+        </div>
+      </div>
+      <div class="device device-tablet on-ipad">
+        <div class="screen">
+          <div class="m m-scan" aria-hidden="true">
+            <div class="m-viewfinder"><span class="m-corners"></span><span class="m-laser"></span></div>
+            <div class="m-sheet">
+              <b>New barcode</b>
+              <span class="m-sub">5 012345 678900 isn’t in your inventory yet.</span>
+              <div class="m-btn" style="margin:0">Create item with this barcode</div>
+              <div class="m-btn alt">Scan again</div>
+            </div>
+          </div>
         </div>
       </div>
       <figcaption>Scan an unknown barcode and TallyBin offers to create the item.</figcaption>
@@ -106,7 +120,8 @@
 <section class="feature" id="adjustments" aria-labelledby="adjustments-title">
   <div class="wrap">
     <figure class="media" data-label="item history">
-      <div class="device device-phone">
+      <div class="views" role="group" aria-label="Show the demo on" hidden><button type="button" data-view="iphone">iPhone</button><button type="button" data-view="ipad">iPad</button></div>
+      <div class="device device-phone on-iphone">
         <div class="screen">
           <div class="m" aria-hidden="true">
             <div class="m-bar"><div><div class="m-title">Copper elbow 1/2 in</div><div class="m-sub">CE-12 · Shelf A</div></div></div>
@@ -120,6 +135,11 @@
             </div>
           </div>
           <img class="real" src="assets/media/adjust-history.webp" alt="An item in TallyBin with its on-hand quantity and a history of adjustments, each with a reason and a time." width="1320" height="2868" loading="lazy">
+        </div>
+      </div>
+      <div class="device device-tablet on-ipad">
+        <div class="screen">
+          <img class="real" src="assets/media/adjust-history-ipad.jpg" alt="An item in TallyBin on an iPad with its on-hand quantity, details and a history of adjustments, each with a reason and a time." width="1376" height="1032" loading="lazy">
         </div>
       </div>
       <figcaption>Every change records what, when and why.</figcaption>
@@ -141,7 +161,8 @@
 <section class="feature" id="alerts" aria-labelledby="alerts-title">
   <div class="wrap">
     <figure class="media" data-label="low-stock list">
-      <div class="device device-phone">
+      <div class="views" role="group" aria-label="Show the demo on" hidden><button type="button" data-view="iphone">iPhone</button><button type="button" data-view="ipad">iPad</button></div>
+      <div class="device device-phone on-iphone">
         <div class="screen">
           <div class="m" aria-hidden="true">
             <div class="m-bar"><div><div class="m-title">Low stock</div><div class="m-sub">8 items at or below threshold</div></div></div>
@@ -154,7 +175,12 @@
               <div class="m-row"><span class="m-thumb t4"></span><span class="m-name"><b>Lever connector 3-port (50)</b><i>Van 1 · threshold 3</i></span><span class="m-qty">2<span class="m-chip m-low">LOW</span></span></div>
             </div>
           </div>
-          <img class="real" src="assets/media/low-stock-list.webp" alt="TallyBin’s item list filtered to low and out-of-stock items." width="1320" height="2868" loading="lazy">
+          <img class="real" src="assets/media/low-stock-list.jpg" alt="TallyBin’s item list filtered to low and out-of-stock items." width="1320" height="2868" loading="lazy">
+        </div>
+      </div>
+      <div class="device device-tablet on-ipad">
+        <div class="screen">
+          <img class="real" src="assets/media/low-stock-list-ipad.jpg" alt="TallyBin’s item list on an iPad, filtered to low and out-of-stock items, with each item’s low-stock threshold." width="1376" height="1032" loading="lazy">
         </div>
       </div>
       <figcaption>Tap the notification and the list opens filtered to what needs ordering.</figcaption>
@@ -174,9 +200,18 @@
 
 <!-- 4. Counts -->
 <section class="feature" id="counts" aria-labelledby="counts-title">
-  <div class="wrap has-tablet">
-    <figure class="media is-tablet" data-label="stock count animation">
-      <div class="device device-tablet">
+  <div class="wrap">
+    <figure class="media" data-label="stock count animation">
+      <div class="views" role="group" aria-label="Show the demo on" hidden><button type="button" data-view="iphone">iPhone</button><button type="button" data-view="ipad">iPad</button></div>
+      <div class="device device-phone on-iphone">
+        <div class="screen">
+          <img class="real real-poster" src="assets/media/count-loop-iphone.jpg" alt="A blind stock count on iPhone: item 1 of 7, Compression coupling 1/2 in, with 18 entered." width="660" height="1434" loading="lazy">
+          <video class="real" autoplay muted loop playsinline preload="none" poster="assets/media/count-loop-iphone.jpg" aria-label="Counting items in a van on iPhone, seeing that one is a unit short of the expected quantity, then being asked to apply the count.">
+            <source src="assets/media/count-loop-iphone.mp4" type="video/mp4">
+          </video>
+        </div>
+      </div>
+      <div class="device device-tablet on-ipad">
         <div class="screen">
           <div class="m" aria-hidden="true">
             <div class="m-bar"><div><div class="m-title">Month-end count</div><div class="m-sub">Van 1 · Blind count · 2 of 7 counted</div></div><img class="m-mark" src="assets/brand/tallybin-mark.svg" alt=""></div>
@@ -203,7 +238,7 @@
           </video>
         </div>
       </div>
-      <figcaption>A blind count of one van on iPad.</figcaption>
+      <figcaption>A blind count of one van.</figcaption>
     </figure>
     <div>
       <div class="tier-line"><span class="tier tier-all">Every plan</span></div>
@@ -222,7 +257,8 @@
 <section class="feature" id="suppliers" aria-labelledby="suppliers-title">
   <div class="wrap">
     <figure class="media" data-label="supplier">
-      <div class="device device-phone">
+      <div class="views" role="group" aria-label="Show the demo on" hidden><button type="button" data-view="iphone">iPhone</button><button type="button" data-view="ipad">iPad</button></div>
+      <div class="device device-phone on-iphone">
         <div class="screen">
           <div class="m" aria-hidden="true">
             <div class="m-bar"><div><div class="m-title">Northgate Plumbing Supply</div><div class="m-sub">Dana Okafor</div></div></div>
@@ -239,6 +275,11 @@
             </div>
           </div>
           <img class="real" src="assets/media/supplier-detail.webp" alt="A supplier in TallyBin with contact details and the items bought from them, with low quantities in red." width="1320" height="2868" loading="lazy">
+        </div>
+      </div>
+      <div class="device device-tablet on-ipad">
+        <div class="screen">
+          <img class="real" src="assets/media/supplier-detail-ipad.jpg" alt="A supplier in TallyBin on an iPad with contact details and the items bought from them, with low quantities in red." width="1376" height="1032" loading="lazy">
         </div>
       </div>
       <figcaption>A supplier, their contact details and what to order from them.</figcaption>
@@ -258,9 +299,18 @@
 
 <!-- 6. Team -->
 <section class="feature" id="team" aria-labelledby="team-title">
-  <div class="wrap has-tablet">
-    <figure class="media is-tablet" data-label="team sign-in animation">
-      <div class="device device-tablet">
+  <div class="wrap">
+    <figure class="media" data-label="team sign-in animation">
+      <div class="views" role="group" aria-label="Show the demo on" hidden><button type="button" data-view="iphone">iPhone</button><button type="button" data-view="ipad">iPad</button></div>
+      <div class="device device-phone on-iphone">
+        <div class="screen">
+          <img class="real real-poster" src="assets/media/team-pin-loop-iphone.jpg" alt="TallyBin’s sign-in screen on iPhone, asking who is using it and listing three team members." width="660" height="1434" loading="lazy">
+          <video class="real" autoplay muted loop playsinline preload="none" poster="assets/media/team-pin-loop-iphone.jpg" aria-label="A team member signing in to TallyBin on a shared iPhone with their PIN, making an adjustment, and the activity list showing their name.">
+            <source src="assets/media/team-pin-loop-iphone.mp4" type="video/mp4">
+          </video>
+        </div>
+      </div>
+      <div class="device device-tablet on-ipad">
         <div class="screen">
           <div class="m m-pin" aria-hidden="true">
             <img class="m-mark" src="assets/brand/tallybin-mark.svg" alt="" style="margin-top:.6em">
@@ -270,13 +320,13 @@
             <div class="m-dots"><i class="f"></i><i class="f"></i><i></i><i></i></div>
             <div class="m-keys" style="width:36%"><span>1</span><span>2</span><span>3</span><span>4</span><span>5</span><span>6</span><span>7</span><span>8</span><span>9</span><span>0</span></div>
           </div>
-          <img class="real real-poster" src="assets/media/team-pin-loop.webp" alt="TallyBin’s sign-in screen on iPad, asking who is using it and listing three team members." width="2752" height="2064" loading="lazy">
-          <video class="real" autoplay muted loop playsinline preload="none" poster="assets/media/team-pin-loop.webp" aria-label="A team member signing in to TallyBin on a shared iPad with their PIN, making an adjustment, and the activity list showing their name.">
+          <img class="real real-poster" src="assets/media/team-pin-loop.jpg" alt="TallyBin’s sign-in screen on iPad, asking who is using it and listing three team members." width="2752" height="2064" loading="lazy">
+          <video class="real" autoplay muted loop playsinline preload="none" poster="assets/media/team-pin-loop.jpg" aria-label="A team member signing in to TallyBin on a shared iPad with their PIN, making an adjustment, and the activity list showing their name.">
             <source src="assets/media/team-pin-loop.mp4" type="video/mp4">
           </video>
         </div>
       </div>
-      <figcaption>Sam, Priya and Tom share one iPad, each with a PIN.</figcaption>
+      <figcaption>Sam, Priya and Tom share one device, each with a PIN.</figcaption>
     </figure>
     <div>
       <div class="tier-line"><span class="tier tier-pro">Pro</span></div>
@@ -293,9 +343,15 @@
 
 <!-- 7. Reports -->
 <section class="feature" id="reports" aria-labelledby="reports-title">
-  <div class="wrap has-tablet">
-    <figure class="media is-tablet" data-label="reports">
-      <div class="device device-tablet">
+  <div class="wrap">
+    <figure class="media" data-label="reports">
+      <div class="views" role="group" aria-label="Show the demo on" hidden><button type="button" data-view="iphone">iPhone</button><button type="button" data-view="ipad">iPad</button></div>
+      <div class="device device-phone on-iphone">
+        <div class="screen">
+          <img class="real" src="assets/media/reports-iphone.jpg" alt="TallyBin’s reports on iPhone, each with its own CSV export. Low stock and reordering shows 8 items short across 3 suppliers." width="660" height="1434" loading="lazy">
+        </div>
+      </div>
+      <div class="device device-tablet on-ipad">
         <div class="screen">
           <div class="m" aria-hidden="true">
             <div class="m-bar"><div><div class="m-title">Low stock and reordering</div><div class="m-sub">Harbor Lane Trades · grouped by supplier</div></div><span class="m-pill on">Export CSV</span></div>
@@ -340,7 +396,8 @@
 <section class="feature" id="backups" aria-labelledby="backups-title">
   <div class="wrap">
     <figure class="media" data-label="backup">
-      <div class="device device-phone">
+      <div class="views" role="group" aria-label="Show the demo on" hidden><button type="button" data-view="iphone">iPhone</button><button type="button" data-view="ipad">iPad</button></div>
+      <div class="device device-phone on-iphone">
         <div class="screen">
           <div class="m" aria-hidden="true">
             <div class="m-bar"><div><div class="m-title">Back up everything</div><div class="m-sub">Choose what to include</div></div></div>
@@ -354,7 +411,12 @@
             <div class="m-card"><div class="m-apps"><span style="--a:#1F6F5C">Files</span><span style="--a:#3B82F6">AirDrop</span><span style="--a:#5D7480">Mail</span><span style="--a:#F5A524">More</span></div></div>
             <div class="m-btn">Share backup</div>
           </div>
-          <img class="real" src="assets/media/backup-share.webp" alt="The iOS share sheet open over TallyBin’s item list, with a backup file ready to save or send." width="1320" height="2868" loading="lazy">
+          <img class="real" src="assets/media/backup-share.jpg" alt="The iOS share sheet open over TallyBin’s item list, with a backup file ready to save or send." width="1320" height="2868" loading="lazy">
+        </div>
+      </div>
+      <div class="device device-tablet on-ipad">
+        <div class="screen">
+          <img class="real" src="assets/media/backup-share-ipad.jpg" alt="The share sheet open over TallyBin’s item list on an iPad, with a backup file ready to save or send." width="1376" height="1032" loading="lazy">
         </div>
       </div>
       <figcaption>One file, kept wherever you choose.</figcaption>
@@ -376,7 +438,8 @@
 <section class="feature" id="privacy" aria-labelledby="privacy-title">
   <div class="wrap">
     <figure class="media" data-label="privacy help">
-      <div class="device device-phone">
+      <div class="views" role="group" aria-label="Show the demo on" hidden><button type="button" data-view="iphone">iPhone</button><button type="button" data-view="ipad">iPad</button></div>
+      <div class="device device-phone on-iphone">
         <div class="screen">
           <div class="m" aria-hidden="true">
             <div class="m-bar"><div><div class="m-title">Where your data lives</div><div class="m-sub">Help</div></div></div>
@@ -385,6 +448,11 @@
             <div class="m-card"><b>Backups are your copy</b><br><span class="m-sub">We can’t recover your data, so keep a recent backup somewhere else.</span></div>
           </div>
           <img class="real" src="assets/media/privacy-help.webp" alt="TallyBin’s in-app help page explaining that data stays on the device." width="1320" height="2868" loading="lazy">
+        </div>
+      </div>
+      <div class="device device-tablet on-ipad">
+        <div class="screen">
+          <img class="real" src="assets/media/privacy-help-ipad.jpg" alt="TallyBin’s in-app help page on an iPad explaining that data stays on the device." width="1376" height="1032" loading="lazy">
         </div>
       </div>
       <figcaption>TallyBin’s own help says the same thing.</figcaption>
@@ -417,7 +485,7 @@
 <footer class="site-footer">
   <div class="wrap">
     <div class="footer-brand">
-      <a class="brand" href="index.html"><svg viewBox="0 0 64 64" aria-hidden="true" focusable="false"><rect width="64" height="64" rx="14" fill="#1F6F5C"/><path d="M17.28 19.13V44.75M26.25 19.13V44.75M35.19 19.13V44.75M44.13 19.13V44.75M12.81 43.56 48.63 20.44" fill="none" stroke="#fff" stroke-width="4.8" stroke-linecap="round"/></svg>TallyBin</a>
+      <a class="brand" href="index.html"><svg viewBox="0 0 64 64" aria-hidden="true" focusable="false"><rect width="64" height="64" rx="14" fill="#1F6F5C"/><g transform="scale(.64)"><path d="M14 20H86Q90 20 90 24V26Q90 30 86 30H14Q10 30 10 26V24Q10 20 14 20ZM15 32.5H85L81 74.5Q80.5 80.5 74.5 80.5H25.5Q19.5 80.5 19 74.5ZM31 38H69Q74 38 74 43V68Q74 73 69 73H31Q26 73 26 68V43Q26 38 31 38Z" fill="#fff" fill-rule="evenodd"/><path d="M38 43.5V67.5M46 43.5V67.5M54 43.5V67.5M62 43.5V67.5M33.5 63.5L66.5 47.5" fill="none" stroke="#fff" stroke-width="4.6" stroke-linecap="round"/></g></svg>TallyBin</a>
       <p>Offline-first inventory for iPhone and iPad. No account, no server, nothing sent anywhere. Coming soon to the App Store.</p>
     </div>
     <div class="footer-cols">

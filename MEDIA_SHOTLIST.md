@@ -64,12 +64,25 @@ ffmpeg -i loop.mov -vf "scale=660:-2" -frames:v 1 frame.png && cwebp -q 78 frame
 Use `scale=1376:-2` and `-resize 1376 0` for iPad. If a video is over 2 MB,
 raise `-crf` by 2 and try again, or shorten it.
 
+## The iPhone and iPad switch
+
+Every demo has an iPhone and an iPad picture, and the switch above it shows one
+or the other. So each slot below needs both, showing the same thing. The second
+picture keeps the name and adds the device: `low-stock-list-ipad.jpg`,
+`count-loop-iphone.mp4`. Pictures added or retaken for the new logo (December
+2026) are `.jpg`, because this Mac can read WebP but not make it. The two
+scanning loops are drawn mock-ups in both frames until they are filmed on real
+devices.
+
+Retake both pictures whenever the app’s logo or layout changes. The logo shows
+in the item list header, the sign-in screen and the lock-screen alert.
+
 ## Slots
 
 13 slots: 9 stills and 4 loops (each loop is an `.mp4` and a `.webp` poster).
 
 ### 1. `hero-loop` — loop, iPhone 6.9″, light
-**Page:** home, hero. **Files:** `hero-loop.mp4`, `.webp` (done).
+**Page:** home, hero. **Files:** `hero-loop.mp4`, `.jpg` (done).
 **Screen:** Items list, All filter, signed in as Sam.
 **Action (8–10 s):** start on the item list → tap − on Copper elbow 1/2 in →
 remove 3 with reason **Used** (22 → 19) → back on the list, where it now shows
@@ -86,7 +99,7 @@ Tip: in the simulator, show the barcode by dragging a PNG of it onto the
 camera feed, or record this one on a real iPhone with the same data.
 
 ### 3. `alert-lockscreen` — still, iPhone 6.9″, dark (lock screen)
-**Page:** home, low-stock alerts. **File:** `alert-lockscreen.webp`.
+**Page:** home, low-stock alerts. **File:** `alert-lockscreen.jpg`.
 **Screen:** the lock screen with TallyBin’s daily low-stock digest: “8 items
 are running low”, naming Push-to-connect elbow 3/4 in, Circuit breaker 20A
 1-pole, 14/2 NM-B cable 250 ft and 5 more. Set the alert time a minute ahead
@@ -113,7 +126,7 @@ and the history list, each movement with its reason and time. (Item history
 doesn’t show names; those are in Activity.)
 
 ### 7. `low-stock-list` — still, iPhone 6.9″, dark
-**Page:** features, Low-stock alerts. **File:** `low-stock-list.webp`.
+**Page:** features, Low-stock alerts. **File:** `low-stock-list.jpg`.
 **Screen:** the item list as opened from the notification: filtered to low
 stock, with low and out-of-stock items marked. (The iPhone list doesn’t show
 thresholds.)
@@ -134,7 +147,7 @@ stop at “Apply this count?” with 2 of 7 counted. Hide the number pad.
 ones flagged (Push-to-connect elbow 3/4 in, Copper elbow 3/4 in, PVC cement).
 
 ### 10. `team-pin-loop` — loop, iPad 13″ landscape, dark
-**Page:** features, Team users (Pro). **Files:** `team-pin-loop.mp4`, `.webp` (done).
+**Page:** features, Team users (Pro). **Files:** `team-pin-loop.mp4`, `.jpg` (done).
 (Built from full-resolution screenshots with crossfades: the simulator
 recorder dropped the Flutter screen changes on this one.)
 **Action (8–10 s):** sign-in screen with Sam, Priya and Tom → tap Priya →
@@ -152,7 +165,7 @@ suppliers”. (The app has no separate grouped-by-supplier view on screen;
 the grouping is in the exported CSV.)
 
 ### 12. `backup-share` — still, iPhone 6.9″, dark
-**Page:** features, Backups. **File:** `backup-share.webp`.
+**Page:** features, Backups. **File:** `backup-share.jpg`.
 **Screen:** the iOS share sheet with the backup file, open over the item list.
 No real contacts or AirDrop names in the share sheet: use a fresh simulator.
 

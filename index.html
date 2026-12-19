@@ -32,7 +32,7 @@
 <a class="skip" href="#main">Skip to content</a>
 <header class="site-header">
   <div class="wrap">
-    <a class="brand" href="index.html" aria-label="TallyBin home"><svg viewBox="0 0 64 64" aria-hidden="true" focusable="false"><rect width="64" height="64" rx="14" fill="#1F6F5C"/><path d="M17.28 19.13V44.75M26.25 19.13V44.75M35.19 19.13V44.75M44.13 19.13V44.75M12.81 43.56 48.63 20.44" fill="none" stroke="#fff" stroke-width="4.8" stroke-linecap="round"/></svg><span class="brand-text">TallyBin</span></a>
+    <a class="brand" href="index.html" aria-label="TallyBin home"><svg viewBox="0 0 64 64" aria-hidden="true" focusable="false"><rect width="64" height="64" rx="14" fill="#1F6F5C"/><g transform="scale(.64)"><path d="M14 20H86Q90 20 90 24V26Q90 30 86 30H14Q10 30 10 26V24Q10 20 14 20ZM15 32.5H85L81 74.5Q80.5 80.5 74.5 80.5H25.5Q19.5 80.5 19 74.5ZM31 38H69Q74 38 74 43V68Q74 73 69 73H31Q26 73 26 68V43Q26 38 31 38Z" fill="#fff" fill-rule="evenodd"/><path d="M38 43.5V67.5M46 43.5V67.5M54 43.5V67.5M62 43.5V67.5M33.5 63.5L66.5 47.5" fill="none" stroke="#fff" stroke-width="4.6" stroke-linecap="round"/></g></svg><span class="brand-text">TallyBin</span></a>
     <nav class="site-nav" aria-label="Main">
       <a href="features.html">Features</a>
       <a href="pricing.html">Pricing</a>
@@ -58,7 +58,8 @@
     </div>
 
     <figure class="media hero-media" data-label="app preview">
-      <div class="device device-phone">
+      <div class="views" role="group" aria-label="Show the demo on" hidden><button type="button" data-view="iphone">iPhone</button><button type="button" data-view="ipad">iPad</button></div>
+      <div class="device device-phone on-iphone">
         <div class="screen">
           <div class="m" aria-hidden="true">
             <div class="m-bar"><div><div class="m-title">Items</div><div class="m-sub">Harbor Lane Trades · 40 items</div></div><img class="m-mark" src="assets/brand/tallybin-mark.svg" alt=""></div>
@@ -73,13 +74,21 @@
             </div>
             <div class="m-btn">Scan a barcode</div>
           </div>
-          <img class="real real-poster" src="assets/media/hero-loop.webp" alt="TallyBin’s item list for a plumbing and electrical business, with low and out-of-stock items flagged." width="1320" height="2868" loading="lazy">
-          <video class="real" autoplay muted loop playsinline preload="metadata" poster="assets/media/hero-loop.webp" aria-label="TallyBin in use: removing three copper elbows as used and seeing the item flagged as low.">
+          <img class="real real-poster" src="assets/media/hero-loop.jpg" alt="TallyBin’s item list for a plumbing and electrical business, with low and out-of-stock items flagged." width="1320" height="2868" loading="lazy">
+          <video class="real" autoplay muted loop playsinline preload="metadata" poster="assets/media/hero-loop.jpg" aria-label="TallyBin in use: removing three copper elbows as used and seeing the item flagged as low.">
             <source src="assets/media/hero-loop.mp4" type="video/mp4">
           </video>
         </div>
       </div>
-      <figcaption class="visually-hidden">A preview of TallyBin on iPhone.</figcaption>
+      <div class="device device-tablet on-ipad">
+        <div class="screen">
+          <img class="real real-poster" src="assets/media/hero-loop-ipad.jpg" alt="TallyBin’s item list on an iPad, with low and out-of-stock items flagged." width="1376" height="1032" loading="lazy">
+          <video class="real" autoplay muted loop playsinline preload="none" poster="assets/media/hero-loop-ipad.jpg" aria-label="TallyBin in use on an iPad: removing three copper elbows as used and seeing the item flagged as low.">
+            <source src="assets/media/hero-loop-ipad.mp4" type="video/mp4">
+          </video>
+        </div>
+      </div>
+      <figcaption class="visually-hidden">A preview of TallyBin on iPhone and iPad.</figcaption>
     </figure>
   </div>
 </section>
@@ -125,7 +134,8 @@
 
     <article class="headline-feature">
       <figure class="media" data-label="scanning animation">
-        <div class="device device-phone">
+        <div class="views" role="group" aria-label="Show the demo on" hidden><button type="button" data-view="iphone">iPhone</button><button type="button" data-view="ipad">iPad</button></div>
+        <div class="device device-phone on-iphone">
           <div class="screen">
             <div class="m m-scan" aria-hidden="true">
               <div class="m-viewfinder"><span class="m-corners"></span><span class="m-laser"></span></div>
@@ -141,6 +151,18 @@
             </video>
           </div>
         </div>
+        <div class="device device-tablet on-ipad">
+          <div class="screen">
+            <div class="m m-scan" aria-hidden="true">
+              <div class="m-viewfinder"><span class="m-corners"></span><span class="m-laser"></span></div>
+              <div class="m-sheet">
+                <div class="m-row" style="padding:0;border:0"><span class="m-thumb t3"></span><span class="m-name"><b>Thread seal tape 1/2 in</b><i>Van 1 · 40 in stock</i></span></div>
+                <div class="m-steps"><span>−1</span><span class="on">−5</span><span>+1</span><span>+5</span></div>
+                <div class="m-btn" style="margin:0">Remove 5 · Used</div>
+              </div>
+            </div>
+          </div>
+        </div>
         <figcaption class="visually-hidden">Scanning a barcode to adjust stock.</figcaption>
       </figure>
       <div>
@@ -154,14 +176,20 @@
 
     <article class="headline-feature">
       <figure class="media" data-label="low-stock alert">
-        <div class="device device-phone">
+        <div class="views" role="group" aria-label="Show the demo on" hidden><button type="button" data-view="iphone">iPhone</button><button type="button" data-view="ipad">iPad</button></div>
+        <div class="device device-phone on-iphone">
           <div class="screen">
             <div class="m m-lock" aria-hidden="true">
               <div class="m-time">7:30</div>
               <div class="m-date">Tuesday 9 March</div>
               <div class="m-notif"><img class="m-mark" src="assets/brand/tallybin-mark.svg" alt=""><b>8 items are running low</b><span>Push-to-connect elbow 3/4 in, Circuit breaker 20A 1-pole, 14/2 NM-B cable 250 ft and 5 more</span><small>TallyBin · now</small></div>
             </div>
-            <img class="real" src="assets/media/alert-lockscreen.webp" alt="A TallyBin low-stock notification on the iPhone lock screen listing items that need reordering." width="1320" height="2868" loading="lazy">
+            <img class="real" src="assets/media/alert-lockscreen.jpg" alt="A TallyBin low-stock notification on the iPhone lock screen listing items that need reordering." width="1320" height="2868" loading="lazy">
+          </div>
+        </div>
+        <div class="device device-tablet on-ipad">
+          <div class="screen">
+            <img class="real" src="assets/media/alert-lockscreen-ipad.jpg" alt="A TallyBin low-stock notification on the iPad lock screen listing items that need reordering." width="1376" height="1032" loading="lazy">
           </div>
         </div>
         <figcaption class="visually-hidden">A daily low-stock digest on the lock screen.</figcaption>
@@ -176,7 +204,8 @@
 
     <article class="headline-feature">
       <figure class="media" data-label="stock count">
-        <div class="device device-phone">
+        <div class="views" role="group" aria-label="Show the demo on" hidden><button type="button" data-view="iphone">iPhone</button><button type="button" data-view="ipad">iPad</button></div>
+        <div class="device device-phone on-iphone">
           <div class="screen">
             <div class="m" aria-hidden="true">
               <div class="m-bar"><div><div class="m-title">Count</div><div class="m-sub">Spot check · Van 1 · Blind count · Review</div></div></div>
@@ -191,6 +220,11 @@
               <div class="m-btn">Apply count</div>
             </div>
             <img class="real" src="assets/media/count-variances.webp" alt="A finished stock count in TallyBin listing the three items that were off, with expected and counted quantities and the variance for each." width="1320" height="2868" loading="lazy">
+          </div>
+        </div>
+        <div class="device device-tablet on-ipad">
+          <div class="screen">
+            <img class="real" src="assets/media/count-variances-ipad.jpg" alt="A finished stock count in TallyBin on an iPad, listing the three items that were off, with expected and counted quantities and the variance for each." width="1376" height="1032" loading="lazy">
           </div>
         </div>
         <figcaption class="visually-hidden">A stock count with variances.</figcaption>
@@ -230,7 +264,7 @@
     </div>
     <svg class="shield" viewBox="0 0 200 220" role="img" aria-label="A shield containing the TallyBin mark">
       <path d="M100 8 182 38v62c0 54-36 96-82 112C54 196 18 154 18 100V38z" fill="#1F6F5C" stroke="#6FD3B8" stroke-width="4"/>
-      <g transform="translate(36 46) scale(2)"><path d="M17.28 19.13V44.75M26.25 19.13V44.75M35.19 19.13V44.75M44.13 19.13V44.75M12.81 43.56 48.63 20.44" fill="none" stroke="#fff" stroke-width="4.8" stroke-linecap="round"/></g>
+      <g transform="translate(36 46) scale(2)"><g transform="scale(.64)"><path d="M14 20H86Q90 20 90 24V26Q90 30 86 30H14Q10 30 10 26V24Q10 20 14 20ZM15 32.5H85L81 74.5Q80.5 80.5 74.5 80.5H25.5Q19.5 80.5 19 74.5ZM31 38H69Q74 38 74 43V68Q74 73 69 73H31Q26 73 26 68V43Q26 38 31 38Z" fill="#fff" fill-rule="evenodd"/><path d="M38 43.5V67.5M46 43.5V67.5M54 43.5V67.5M62 43.5V67.5M33.5 63.5L66.5 47.5" fill="none" stroke="#fff" stroke-width="4.6" stroke-linecap="round"/></g></g>
     </svg>
   </div>
 </section>
@@ -279,7 +313,7 @@
 <footer class="site-footer">
   <div class="wrap">
     <div class="footer-brand">
-      <a class="brand" href="index.html"><svg viewBox="0 0 64 64" aria-hidden="true" focusable="false"><rect width="64" height="64" rx="14" fill="#1F6F5C"/><path d="M17.28 19.13V44.75M26.25 19.13V44.75M35.19 19.13V44.75M44.13 19.13V44.75M12.81 43.56 48.63 20.44" fill="none" stroke="#fff" stroke-width="4.8" stroke-linecap="round"/></svg>TallyBin</a>
+      <a class="brand" href="index.html"><svg viewBox="0 0 64 64" aria-hidden="true" focusable="false"><rect width="64" height="64" rx="14" fill="#1F6F5C"/><g transform="scale(.64)"><path d="M14 20H86Q90 20 90 24V26Q90 30 86 30H14Q10 30 10 26V24Q10 20 14 20ZM15 32.5H85L81 74.5Q80.5 80.5 74.5 80.5H25.5Q19.5 80.5 19 74.5ZM31 38H69Q74 38 74 43V68Q74 73 69 73H31Q26 73 26 68V43Q26 38 31 38Z" fill="#fff" fill-rule="evenodd"/><path d="M38 43.5V67.5M46 43.5V67.5M54 43.5V67.5M62 43.5V67.5M33.5 63.5L66.5 47.5" fill="none" stroke="#fff" stroke-width="4.6" stroke-linecap="round"/></g></svg>TallyBin</a>
       <p>Offline-first inventory for iPhone and iPad. No account, no server, nothing sent anywhere. Coming soon to the App Store.</p>
     </div>
     <div class="footer-cols">
