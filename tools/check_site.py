@@ -10,8 +10,9 @@ from html.parser import HTMLParser
 from urllib.parse import urlsplit
 
 ROOT = pathlib.Path(__file__).resolve().parent.parent
-ALLOWED_EXTERNAL_LINKS = ("https://www.apple.com/", "https://reportaproblem.apple.com/")
+ALLOWED_EXTERNAL_LINKS = ("https://stricklanddigitalstudios.com/", "https://www.apple.com/", "https://reportaproblem.apple.com/")
 OG_PREFIX = "https://dstricklandsds.github.io/tallybin-site/"
+BASE = urlsplit(OG_PREFIX).path
 
 class Page(HTMLParser):
     def __init__(self):
@@ -35,7 +36,7 @@ for name, pp in parsed.items():
     for tag, key, ref, attrs in pp.refs:
         u = urlsplit(ref)
         if u.scheme in ("http", "https"):
-            if tag == "meta" and ref.startswith(OG_PREFIX):
+            if (tag == "meta" or attrs.get("rel") == "canonical") and ref.startswith(OG_PREFIX):
                 local = ROOT / ref[len(OG_PREFIX):]
                 if ref[len(OG_PREFIX):] and not local.exists(): errors.append(f"{name}: og target missing {ref}")
                 continue
@@ -43,6 +44,9 @@ for name, pp in parsed.items():
             errors.append(f"{name}: external {tag}[{key}] {ref}")
             continue
         if u.scheme in ("mailto", "data"): continue
+        if name == "404.html" and not ref.startswith("#"):  # shown at any address, so it needs full paths
+            if not ref.startswith(BASE): errors.append(f"404.html: {ref} must start with {BASE}"); continue
+            ref = ref[len(BASE):] or "index.html"; u = urlsplit(ref)
         if ref.startswith("/"): errors.append(f"{name}: root-relative link {ref} breaks under /tallybin-site/")
         target = name if not u.path else u.path
         if u.path and not (ROOT / u.path).exists():
@@ -58,6 +62,9 @@ for ref in css_urls:
 
 for name, path in pages.items():
     if "<!-- header:start" not in path.read_text(): errors.append(f"{name}: not built (no shared header)")
+listed = set(re.findall(r"<loc>(.*?)</loc>", (ROOT / "sitemap.xml").read_text())) if (ROOT / "sitemap.xml").exists() else set()
+wanted = {OG_PREFIX + ("" if n == "index.html" else n) for n in pages if n not in ("404.html", "beta.html")}
+for u in sorted(listed ^ wanted): errors.append(f"sitemap.xml: {'extra' if u in listed else 'missing'} {u}")
 if not (ROOT / ".nojekyll").exists(): errors.append(".nojekyll missing")
 
 print(f"Checked {len(pages)} pages.")

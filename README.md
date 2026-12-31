@@ -15,6 +15,10 @@ loaded from any other host.
 | `support.html` | Contact and FAQ. |
 | `beta.html` | “Help test TallyBin”: who it suits, what testers do, requesting a place by email (the owner vets every request). |
 | `press.html` | Press kit: facts, logos, screenshots, founder story. |
+| `404.html` | Shown for any address that doesn’t exist. Its links start with `/tallybin-site/`. |
+
+`sitemap.xml` lists the pages for search engines; `tools/build.py` writes it.
+`beta.html` is left out on purpose, because the owner picks testers personally.
 
 The app links to `privacy.html`, `terms.html` and `support.html`, and App Store
 Connect uses the same addresses. **Keep those file names**: changing them breaks links
@@ -29,10 +33,10 @@ the LLC's legal name once it is approved.
 - `python3 tools/check_site.py` checks every link, anchor and asset, that
   nothing loads from another host, and lists media still to capture.
 - Preview: `python3 -m http.server 8000`, then open http://localhost:8000/.
-- All links are relative, so the site works under `/tallybin-site/` and on a
-  custom domain. The only absolute URLs are `og:url` and `og:image`, which
-  social sites need; change `SITE` in `tools/build.py` when the domain
-  changes and rebuild.
+- Links between pages are relative, except in `404.html`. The canonical,
+  `og:url`, `og:image` and sitemap addresses are absolute; if the site moves,
+  change `SITE` in `tools/build.py` and `OG_PREFIX` in `tools/check_site.py`,
+  rebuild, then fix the two links in the text of `404.html` by hand.
 - `.nojekyll` stops GitHub Pages running Jekyll. Keep it.
 
 ## Brand and media
